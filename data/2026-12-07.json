@@ -1,0 +1,565 @@
+{
+  "week_id": "2026-12-07",
+  "generated_at": "2026-12-05T08:39:45.769860+00:00",
+  "publish_at": "2026-12-07T08:00:00+09:00",
+  "site_title": "AI & AI 활용 기계공학 주간 논문 브리핑",
+  "provider": "openai_compat",
+  "impact_lookback_days": 365,
+  "latest_lookback_days": 14,
+  "tracks": {
+    "ai": [
+      {
+        "arxiv_id": "2612.06188",
+        "title": "Autonomous navigation of interconnected tethered drones in a partially known environment with obstacles",
+        "authors": [
+          "Michele Bolognini",
+          "Danilo Saccani",
+          "Fabrizio Cirillo",
+          "Lorenzo Fagiano"
+        ],
+        "summary": "Systems of tethered multicopters are multi-copter drones connected one to the other by an electric tether providing energy and communication. They are capturing the interest of researchers and industry due to their versatility and prolonged flight time. The tether enables continuous power supply from ground and fast, reliable, all-to-all communication. Nevertheless, it couples the vehicles, introducing range limitations and challenging control and navigation problems, in particular in presence of obstacles that are not fully known a-priori. To solve these challenges, a new approach based on a combination of off-line and real-time optimization is proposed. An off-line mission planning method is used to find optimal configurations for these peculiar systems in the nominal environment, guaranteeing safety with regards to the presence of the tether and obstacles. Furthermore, an on-line, real-time, reactive tracking algorithm based on Model Predictive Control is presented to bring the system to the aforementioned optimal configuration, coping with the presence of unexpected static obstacles. Such procedure also ensures collision avoidance, both for the vehicles and for the tether connecting them. The mentioned contributions are validated through simulation with realistic models of the drones and tethers.",
+        "categories": [
+          "cs.RO",
+          "cs.MA",
+          "eess.SY"
+        ],
+        "published": "2026-12-03T18:10:50+00:00",
+        "updated": "2026-12-03T18:10:50+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.06188v1",
+        "abs_url": "https://arxiv.org/abs/2612.06188",
+        "track": "ai",
+        "slot": "impact",
+        "citation_count": 2,
+        "influential_citation_count": 0,
+        "s2_url": "https://www.semanticscholar.org/paper/28a51acfcaabfbb02bcd7382d30bf2b7bff70a8f",
+        "tldr": "An off-line mission planning method is used to find optimal configurations for tethered multicopters in the nominal environment, guaranteeing safety with regards to the presence of the tether and obstacles, and an on-line, real-time, reactive tracking algorithm based on Model Predictive Control is presented to bring the system to the aforementioned optimal configuration.",
+        "matched_keywords": [],
+        "affiliations": [],
+        "source": "arxiv",
+        "hf_upvotes": null,
+        "venue": null,
+        "title_local": null,
+        "title_ko": "장애물이 있는 부분적으로 알려진 환경에서 상호 연결된 계류식 드론의 자율 주행",
+        "summary_ko": "- 전선으로 연결된 계류식 드론(tethered multicopter)은 장시간 비행이 가능하지만 복잡한 제어 문제가 따른다.\n- 본 논문은 사전 정보와 실시간 최적화를 결합하여 장애물 회피와 자율 주행을 수행하는 새로운 접근법을 제안한다.\n- 오프라인 임무 계획으로 최적 경로를 설정하고 모델 예측 제어(MPC) 기반의 실시간 알고리즘으로 이를 추적한다.\n- 이 방식은 드론 본체와 이들을 연결하는 전선의 충돌을 방지하며 예상치 못한 정적 장애물에 대응한다.\n- 현실적인 드론 및 전선 모델 기반 시뮬레이션을 통해 안전성과 제어 성능의 유효성을 검증하였다.",
+        "tags": [
+          "자율주행",
+          "계류식 드론",
+          "모델 예측 제어",
+          "로봇공학"
+        ],
+        "topics": [
+          "강화학습·로보틱스"
+        ]
+      },
+      {
+        "arxiv_id": "2612.04362",
+        "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+        "authors": [
+          "Chengyang Li",
+          "Bai Xu",
+          "Chi Su",
+          "Anqi Li",
+          "Haowen Sun",
+          "Kui Wu",
+          "Li Lin",
+          "Yiming Shi",
+          "Jinshan Ren",
+          "Fengrui Tian",
+          "Chenhao Li",
+          "Maximilian Schmitz",
+          "Zhiyang Dou",
+          "Zhen Wu",
+          "Zihan Wang",
+          "Shuangyu Xie",
+          "Kaiyuan Chen",
+          "Yuxin Chen",
+          "Thomas Tian",
+          "Boris Ivanovic",
+          "Yi Ru Wang",
+          "Kolento Hou",
+          "Yuxuan Kuang",
+          "Xiangtong Yao",
+          "Yi Xie",
+          "Jiahui Lei",
+          "Wentao Zhu",
+          "Yizhou Wang",
+          "Yueqi Duan",
+          "Mingsheng Long",
+          "Mingyu Ding",
+          "Alois Knoll",
+          "Jan Peters",
+          "Danica Kragic",
+          "Aude Billard",
+          "Robert Katzschmann",
+          "Dhruv Shah",
+          "Wojciech Matusik",
+          "Marco Pavone",
+          "Abhishek Gupta",
+          "Dieter Fox",
+          "Masayoshi Tomizuka",
+          "Ken Goldberg",
+          "Jitendra Malik",
+          "Zhaoshuo Li",
+          "C. Karen Liu",
+          "Jiajun Wu",
+          "Jianfei Yang",
+          "Shuran Song",
+          "Linxi \"Jim\" Fan",
+          "Ming-Yu Liu",
+          "Pieter Abbeel",
+          "Jialong Wu",
+          "Fangfu Liu",
+          "Jiangran Lyu"
+        ],
+        "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
+        "categories": [
+          "cs.RO"
+        ],
+        "published": "2026-12-02T18:59:55+00:00",
+        "updated": "2026-12-02T18:59:55+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.04362v1",
+        "abs_url": "https://arxiv.org/abs/2612.04362",
+        "track": "ai",
+        "slot": "latest",
+        "citation_count": null,
+        "influential_citation_count": null,
+        "s2_url": null,
+        "tldr": null,
+        "matched_keywords": [],
+        "affiliations": [],
+        "source": "huggingface",
+        "hf_upvotes": 215,
+        "venue": null,
+        "title_local": null,
+        "title_ko": "엠보디버스: 오픈 월드 로봇을 위한 범용 물리 지능 벤치마크",
+        "summary_ko": "- 기존 물리 AI(Physical AI) 벤치마크는 제한된 로봇 플랫폼과 활동에 집중되어 실제 환경 평가에 한계가 있다.\n- 본 연구에서는 오픈 월드 형태와 과제 시나리오를 다루는 대규모 벤치마크인 엠보디버스(EmbodiVerse)를 제안한다.\n- 이 벤치마크는 실제 시나리오 기반의 현실-시뮬레이션 파이프라인(real-to-sim pipeline)을 통해 구축된 1,000개의 과제를 포함한다.\n- 이상적인 조건뿐만 아니라 센서 및 구동기 결함 등 실제 배치 환경의 장애 상황을 포함하여 강건성을 평가한다.\n- 다양한 형태에 걸친 기초 모델(foundation model)의 한계를 드러내며 오픈 월드 물리 AI 발전을 위한 공유 플랫폼을 제공한다.",
+        "tags": [
+          "로봇공학",
+          "물리 AI",
+          "벤치마크",
+          "시뮬레이션"
+        ],
+        "topics": [
+          "강화학습·로보틱스"
+        ]
+      }
+    ],
+    "mech": [
+      {
+        "arxiv_id": "doi:10.62311/nesx/rp-f12026",
+        "title": "Disaster Digital Twins: AI World Models for Predicting Cascading Infrastructure Failures",
+        "authors": [
+          "Murali Krishna Pasupuleti"
+        ],
+        "summary": "This study investigates how disaster digital twins can be operationalized as AI world models to anticipate cascading infrastructure failures under compound hazards. The central premise is that critical services—power, water, telecommunications, healthcare, and transportation—form a tightly coupled, multi-layer network in which disruptions propagate nonlinearly through physical dependencies, cyber-physical controls, and human operational responses. A unified digital-twin architecture is specified that combines (i) a dependency graph capturing inter-service coupling, (ii) a latent-dynamics world model that forecasts multi-step system trajectories, and (iii) probabilistic inference to quantify uncertainty and support scenario-based decision-making. The framework is illustrated through a Texas Winter Storm Uri (February 2021) case context, using publicly reported impact indicators—including customer interruptions, demand stress, and post-event mortality signals—to demonstrate how cross-sector consequences can be represented and interrogated inside a digital twin. Results are reported as interpretable, decision-oriented outputs: a dependency graph identifying high-leverage coupling paths, a set of risk indicators for cascade amplification, and quantitative summaries of observed consequences from the case context. The analysis emphasizes methodological transparency by explicitly labelling the data sources and highlighting where uncertainty bounds are critical for governance. The contribution is a manuscript-ready blueprint for building and evaluating disaster digital twins as predictive world models that can augment resilience planning, emergency operations, and infrastructure investment prioritization. Keywords: digital twin; world model; cascading failure; critical infrastructure; graph neural networks; uncertainty quantification; resilience; Winter Storm Uri",
+        "categories": [],
+        "published": "2026-02-28T00:00:00+00:00",
+        "updated": "2026-02-28T00:00:00+00:00",
+        "pdf_url": "",
+        "abs_url": "https://doi.org/10.62311/nesx/rp-f12026",
+        "track": "mech",
+        "slot": "impact",
+        "citation_count": 176,
+        "influential_citation_count": 0,
+        "s2_url": null,
+        "tldr": null,
+        "matched_keywords": [
+          "neural network",
+          "stress",
+          "digital twin",
+          "relevance:0.85"
+        ],
+        "affiliations": [],
+        "source": "openalex",
+        "hf_upvotes": null,
+        "venue": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
+        "title_local": null,
+        "title_ko": "재난 디지털 트윈: 연쇄적 인프라 고장을 예측하기 위한 인공지능 월드 모델",
+        "summary_ko": "- 전력, 수도, 교통 등 핵심 기반 시설들은 복잡하게 얽혀 있어 복합 재난 시 비선형적인 연쇄 고장을 일으킨다.\n- 본 연구는 재난 상황에서 인프라의 연쇄적 피해를 예측하기 위해 인공지능 기반의 재난 디지털 트윈 아키텍처를 제안한다.\n- 이 시스템은 서비스 간 의존성 그래프와 잠재 동역학 월드 모델(latent-dynamics world model), 확률적 추론을 통합한다.\n- 2021년 텍사스 겨울 폭풍 우리(Uri) 사례를 바탕으로 교차 부문 피해와 위험 지표를 시뮬레이션하여 그 결과를 도출하였다.\n- 불확실성 정량화를 통해 복원력 계획과 비상 운영을 지원하는 실용적인 예측 모델 설계 지침을 제공한다.",
+        "tags": [
+          "디지털 트윈",
+          "인프라 고장",
+          "인공지능",
+          "그래프 신경망"
+        ],
+        "topics": [
+          "진단·디지털트윈"
+        ]
+      },
+      {
+        "arxiv_id": "doi:10.1016/j.oceaneng.2026.129485",
+        "title": "Surrogate-assisted reliability based design optimization of offshore wind turbine monopiles accounting for geotechnical uncertainties and frequency constraints",
+        "authors": [
+          "M. Montserrat",
+          "T. Miras",
+          "E. Fekhari",
+          "Marcos Arroyo",
+          "Cormac Reale",
+          "Luke J. Prendergast"
+        ],
+        "summary": "The design of monopile foundations for offshore wind turbines (OWTs) must ensure adequate dynamic performance despite significant geotechnical uncertainty, among other criteria. Offshore fixed-foundation wind turbines commonly operate above the rotor (1P) excitation frequency, making the first natural frequency a critical design parameter. Variability in shallow rock layers, can induce significant shifts in this frequency, potentially increasing fatigue risk. However, current industrial practice often relies on deterministic soil properties, which limits the explicit treatment of reliability in early-stage design. This paper presents a surrogate-assisted framework for uncertainty quantification, reliability assessment, and Reliability-Based Design Optimization (RBDO) of monopile-supported OWT foundations under frequency-based constraints. Gaussian Process surrogate models are used to emulate finite-element simulations, enabling efficient propagation of soil variability and estimation of low failure probabilities associated with dynamic performance. The framework is applied to a case study in which monopile volume is minimized under a probabilistic constraint of the first natural frequency and a deterministic geometric constraint. The study demonstrates the feasibility of integrating probabilistic geotechnical modeling and RBDO into offshore foundation design workflows, and highlights the value of reliability-informed optimization.",
+        "categories": [],
+        "published": "2026-12-03T00:00:00+00:00",
+        "updated": "2026-12-03T00:00:00+00:00",
+        "pdf_url": "",
+        "abs_url": "https://doi.org/10.1016/j.oceaneng.2026.129485",
+        "track": "mech",
+        "slot": "latest",
+        "citation_count": 0,
+        "influential_citation_count": 0,
+        "s2_url": null,
+        "tldr": null,
+        "matched_keywords": [
+          "surrogate model",
+          "fatigue",
+          "design optimization",
+          "relevance:0.85"
+        ],
+        "affiliations": [
+          "Universitat Politècnica de Catalunya",
+          "International Center for Numerical Methods in Engineering",
+          "University of Bath",
+          "University of Nottingham"
+        ],
+        "source": "openalex",
+        "hf_upvotes": null,
+        "venue": "Ocean Engineering",
+        "title_local": null,
+        "title_ko": "지반 불확실성과 주파수 제약을 고려한 대형 해상풍력 단각말뚝의 대리모델 기반 신뢰성 기반 설계 최적화",
+        "summary_ko": "- 해상풍력발전기 단각말뚝(monopile) 기초는 지반의 불확실성 속에서도 적절한 동적 성능을 유지해야 하는 설계 과제가 존재한다.\n- 기존 산업계는 주로 결정론적(deterministic) 토양 물성을 사용하여 초기 설계 단계에서 명시적인 신뢰성 검토가 제한적이다.\n- 본 논문은 유한요소 시뮬레이션을 대체하는 가우스 과정(Gaussian Process) 대리모델을 활용해 토양 가변성과 실패 확률을 효율적으로 분석한다.\n- 첫 번째 고유진동수 확률적 제약과 기하학적 제약 조건을 만족하면서 단각말뚝의 체적을 최소화하는 최적화 프레임워크를 적용했다.\n- 확률론적 지반 모델링과 신뢰성 기반 설계 최적화(RBDO)의 통합 가능성을 입증하여 향후 해상풍력 기초 설계의 안전성을 높인다.",
+        "tags": [
+          "신뢰성 기반 설계 최적화",
+          "해상풍력 단각말뚝",
+          "가우스 과정 대리모델",
+          "지반 불확실성"
+        ],
+        "topics": [
+          "설계최적화·생성형 설계"
+        ]
+      }
+    ],
+    "kr": [
+      {
+        "arxiv_id": "doi:10.3795/ksme-a.2026.50.11.847",
+        "title": "Development of Feature Images Considering Fault Characteristics for Gearbox Condition Classification",
+        "authors": [
+          "Jeong Jun Lee",
+          "Dong Hee Park",
+          "Da Hyeon Ham",
+          "Sang Min Choo",
+          "Byeong-Keun Choi"
+        ],
+        "summary": "본 연구에서는 센서 위치 정보를 진단 과정에 반영한 새로운 이미지 기반 결함 분류 방법을 제안한다. 다수의 센서에서 획득된 진동 신호를 RGB 특징 이미지로 변환하고, 각 센서 위치에서 추출된 시간 영역, 주파수 영역, 켑스트럼 영역 특징을 각각 적색, 녹색, 청색 채널에 매핑하였다. 이를 통해 진단 특징과 공간 정보를 하나의 이미지 내에서 동시에 시각화할 수 있도록 한다. 이후 생성된 특징 이미지를 입력으로 하여 합성곱 신경망(CNN: convolutional neural network)을 학습시켜 복합 결함을 포함한 다양한 결함 상태를 분류하였다. 제안된 방법은 결함 유형과 발생 위치를 직관적으로 식별할 수 있어 해석 가능성과 진단 정확도를 향상시킨다. 여섯 가지 결함 시나리오로 구성된 기어박스 시험 장치를 이용한 실험을 통해 제안 방법이 기존 특징 기반 진단 방법 대비 우수한 성능을 보임을 확인하였다.",
+        "categories": [],
+        "published": "2026-11-23T00:00:00+00:00",
+        "updated": "2026-11-23T00:00:00+00:00",
+        "pdf_url": "",
+        "abs_url": "https://doi.org/10.3795/ksme-a.2026.50.11.847",
+        "track": "kr",
+        "slot": "latest",
+        "citation_count": 0,
+        "influential_citation_count": 0,
+        "s2_url": null,
+        "tldr": null,
+        "matched_keywords": [
+          "neural network",
+          "relevance:0.85"
+        ],
+        "affiliations": [
+          "Ulsan College",
+          "Gyeongsang National University"
+        ],
+        "source": "openalex_kr",
+        "hf_upvotes": null,
+        "venue": "대한기계학회논문집 A",
+        "title_local": "기어박스 상태 분류를 위한 결함 특성 기반 특징 이미지 개발",
+        "title_ko": "기어박스 상태 분류를 위한 결함 특성 기반 특징 이미지 개발",
+        "summary_ko": "- 다수의 센서에서 수집된 진동 신호를 활용하여 기어박스의 다양한 복합 결함을 효과적으로 분류하는 연구를 수행함.\n- 센서의 위치 정보와 고장 특성을 동시에 반영하기 위해 진동 신호를 RGB 채널 기반의 특징 이미지로 변환하는 방법을 제안함.\n- 시간, 주파수, 켑스트럼 영역에서 추출한 특징을 각각 적색, 녹색, 청색 채널에 매핑하여 하나의 시각적 이미지로 통합함.\n- 생성된 특징 이미지를 합성곱 신경망(CNN)에 입력하여 기어박스의 결함 상태와 발생 위치를 직관적으로 학습 및 분류함.\n- 6가지 결함 시나리오 실험을 통해 기존 방법 대비 우수한 진단 정확도와 높은 해석 가능성을 입증함.",
+        "tags": [
+          "기어박스",
+          "특징 이미지",
+          "합성곱 신경망",
+          "상태 진단"
+        ],
+        "topics": [
+          "진단·디지털트윈"
+        ]
+      }
+    ]
+  },
+  "papers": [
+    {
+      "arxiv_id": "2612.06188",
+      "title": "Autonomous navigation of interconnected tethered drones in a partially known environment with obstacles",
+      "authors": [
+        "Michele Bolognini",
+        "Danilo Saccani",
+        "Fabrizio Cirillo",
+        "Lorenzo Fagiano"
+      ],
+      "summary": "Systems of tethered multicopters are multi-copter drones connected one to the other by an electric tether providing energy and communication. They are capturing the interest of researchers and industry due to their versatility and prolonged flight time. The tether enables continuous power supply from ground and fast, reliable, all-to-all communication. Nevertheless, it couples the vehicles, introducing range limitations and challenging control and navigation problems, in particular in presence of obstacles that are not fully known a-priori. To solve these challenges, a new approach based on a combination of off-line and real-time optimization is proposed. An off-line mission planning method is used to find optimal configurations for these peculiar systems in the nominal environment, guaranteeing safety with regards to the presence of the tether and obstacles. Furthermore, an on-line, real-time, reactive tracking algorithm based on Model Predictive Control is presented to bring the system to the aforementioned optimal configuration, coping with the presence of unexpected static obstacles. Such procedure also ensures collision avoidance, both for the vehicles and for the tether connecting them. The mentioned contributions are validated through simulation with realistic models of the drones and tethers.",
+      "categories": [
+        "cs.RO",
+        "cs.MA",
+        "eess.SY"
+      ],
+      "published": "2026-12-03T18:10:50+00:00",
+      "updated": "2026-12-03T18:10:50+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06188v1",
+      "abs_url": "https://arxiv.org/abs/2612.06188",
+      "track": "ai",
+      "slot": "impact",
+      "citation_count": 2,
+      "influential_citation_count": 0,
+      "s2_url": "https://www.semanticscholar.org/paper/28a51acfcaabfbb02bcd7382d30bf2b7bff70a8f",
+      "tldr": "An off-line mission planning method is used to find optimal configurations for tethered multicopters in the nominal environment, guaranteeing safety with regards to the presence of the tether and obstacles, and an on-line, real-time, reactive tracking algorithm based on Model Predictive Control is presented to bring the system to the aforementioned optimal configuration.",
+      "matched_keywords": [],
+      "affiliations": [],
+      "source": "arxiv",
+      "hf_upvotes": null,
+      "venue": null,
+      "title_local": null,
+      "title_ko": "장애물이 있는 부분적으로 알려진 환경에서 상호 연결된 계류식 드론의 자율 주행",
+      "summary_ko": "- 전선으로 연결된 계류식 드론(tethered multicopter)은 장시간 비행이 가능하지만 복잡한 제어 문제가 따른다.\n- 본 논문은 사전 정보와 실시간 최적화를 결합하여 장애물 회피와 자율 주행을 수행하는 새로운 접근법을 제안한다.\n- 오프라인 임무 계획으로 최적 경로를 설정하고 모델 예측 제어(MPC) 기반의 실시간 알고리즘으로 이를 추적한다.\n- 이 방식은 드론 본체와 이들을 연결하는 전선의 충돌을 방지하며 예상치 못한 정적 장애물에 대응한다.\n- 현실적인 드론 및 전선 모델 기반 시뮬레이션을 통해 안전성과 제어 성능의 유효성을 검증하였다.",
+      "tags": [
+        "자율주행",
+        "계류식 드론",
+        "모델 예측 제어",
+        "로봇공학"
+      ],
+      "topics": [
+        "강화학습·로보틱스"
+      ]
+    },
+    {
+      "arxiv_id": "2612.04362",
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "authors": [
+        "Chengyang Li",
+        "Bai Xu",
+        "Chi Su",
+        "Anqi Li",
+        "Haowen Sun",
+        "Kui Wu",
+        "Li Lin",
+        "Yiming Shi",
+        "Jinshan Ren",
+        "Fengrui Tian",
+        "Chenhao Li",
+        "Maximilian Schmitz",
+        "Zhiyang Dou",
+        "Zhen Wu",
+        "Zihan Wang",
+        "Shuangyu Xie",
+        "Kaiyuan Chen",
+        "Yuxin Chen",
+        "Thomas Tian",
+        "Boris Ivanovic",
+        "Yi Ru Wang",
+        "Kolento Hou",
+        "Yuxuan Kuang",
+        "Xiangtong Yao",
+        "Yi Xie",
+        "Jiahui Lei",
+        "Wentao Zhu",
+        "Yizhou Wang",
+        "Yueqi Duan",
+        "Mingsheng Long",
+        "Mingyu Ding",
+        "Alois Knoll",
+        "Jan Peters",
+        "Danica Kragic",
+        "Aude Billard",
+        "Robert Katzschmann",
+        "Dhruv Shah",
+        "Wojciech Matusik",
+        "Marco Pavone",
+        "Abhishek Gupta",
+        "Dieter Fox",
+        "Masayoshi Tomizuka",
+        "Ken Goldberg",
+        "Jitendra Malik",
+        "Zhaoshuo Li",
+        "C. Karen Liu",
+        "Jiajun Wu",
+        "Jianfei Yang",
+        "Shuran Song",
+        "Linxi \"Jim\" Fan",
+        "Ming-Yu Liu",
+        "Pieter Abbeel",
+        "Jialong Wu",
+        "Fangfu Liu",
+        "Jiangran Lyu"
+      ],
+      "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published": "2026-12-02T18:59:55+00:00",
+      "updated": "2026-12-02T18:59:55+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.04362v1",
+      "abs_url": "https://arxiv.org/abs/2612.04362",
+      "track": "ai",
+      "slot": "latest",
+      "citation_count": null,
+      "influential_citation_count": null,
+      "s2_url": null,
+      "tldr": null,
+      "matched_keywords": [],
+      "affiliations": [],
+      "source": "huggingface",
+      "hf_upvotes": 215,
+      "venue": null,
+      "title_local": null,
+      "title_ko": "엠보디버스: 오픈 월드 로봇을 위한 범용 물리 지능 벤치마크",
+      "summary_ko": "- 기존 물리 AI(Physical AI) 벤치마크는 제한된 로봇 플랫폼과 활동에 집중되어 실제 환경 평가에 한계가 있다.\n- 본 연구에서는 오픈 월드 형태와 과제 시나리오를 다루는 대규모 벤치마크인 엠보디버스(EmbodiVerse)를 제안한다.\n- 이 벤치마크는 실제 시나리오 기반의 현실-시뮬레이션 파이프라인(real-to-sim pipeline)을 통해 구축된 1,000개의 과제를 포함한다.\n- 이상적인 조건뿐만 아니라 센서 및 구동기 결함 등 실제 배치 환경의 장애 상황을 포함하여 강건성을 평가한다.\n- 다양한 형태에 걸친 기초 모델(foundation model)의 한계를 드러내며 오픈 월드 물리 AI 발전을 위한 공유 플랫폼을 제공한다.",
+      "tags": [
+        "로봇공학",
+        "물리 AI",
+        "벤치마크",
+        "시뮬레이션"
+      ],
+      "topics": [
+        "강화학습·로보틱스"
+      ]
+    },
+    {
+      "arxiv_id": "doi:10.62311/nesx/rp-f12026",
+      "title": "Disaster Digital Twins: AI World Models for Predicting Cascading Infrastructure Failures",
+      "authors": [
+        "Murali Krishna Pasupuleti"
+      ],
+      "summary": "This study investigates how disaster digital twins can be operationalized as AI world models to anticipate cascading infrastructure failures under compound hazards. The central premise is that critical services—power, water, telecommunications, healthcare, and transportation—form a tightly coupled, multi-layer network in which disruptions propagate nonlinearly through physical dependencies, cyber-physical controls, and human operational responses. A unified digital-twin architecture is specified that combines (i) a dependency graph capturing inter-service coupling, (ii) a latent-dynamics world model that forecasts multi-step system trajectories, and (iii) probabilistic inference to quantify uncertainty and support scenario-based decision-making. The framework is illustrated through a Texas Winter Storm Uri (February 2021) case context, using publicly reported impact indicators—including customer interruptions, demand stress, and post-event mortality signals—to demonstrate how cross-sector consequences can be represented and interrogated inside a digital twin. Results are reported as interpretable, decision-oriented outputs: a dependency graph identifying high-leverage coupling paths, a set of risk indicators for cascade amplification, and quantitative summaries of observed consequences from the case context. The analysis emphasizes methodological transparency by explicitly labelling the data sources and highlighting where uncertainty bounds are critical for governance. The contribution is a manuscript-ready blueprint for building and evaluating disaster digital twins as predictive world models that can augment resilience planning, emergency operations, and infrastructure investment prioritization. Keywords: digital twin; world model; cascading failure; critical infrastructure; graph neural networks; uncertainty quantification; resilience; Winter Storm Uri",
+      "categories": [],
+      "published": "2026-02-28T00:00:00+00:00",
+      "updated": "2026-02-28T00:00:00+00:00",
+      "pdf_url": "",
+      "abs_url": "https://doi.org/10.62311/nesx/rp-f12026",
+      "track": "mech",
+      "slot": "impact",
+      "citation_count": 176,
+      "influential_citation_count": 0,
+      "s2_url": null,
+      "tldr": null,
+      "matched_keywords": [
+        "neural network",
+        "stress",
+        "digital twin",
+        "relevance:0.85"
+      ],
+      "affiliations": [],
+      "source": "openalex",
+      "hf_upvotes": null,
+      "venue": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
+      "title_local": null,
+      "title_ko": "재난 디지털 트윈: 연쇄적 인프라 고장을 예측하기 위한 인공지능 월드 모델",
+      "summary_ko": "- 전력, 수도, 교통 등 핵심 기반 시설들은 복잡하게 얽혀 있어 복합 재난 시 비선형적인 연쇄 고장을 일으킨다.\n- 본 연구는 재난 상황에서 인프라의 연쇄적 피해를 예측하기 위해 인공지능 기반의 재난 디지털 트윈 아키텍처를 제안한다.\n- 이 시스템은 서비스 간 의존성 그래프와 잠재 동역학 월드 모델(latent-dynamics world model), 확률적 추론을 통합한다.\n- 2021년 텍사스 겨울 폭풍 우리(Uri) 사례를 바탕으로 교차 부문 피해와 위험 지표를 시뮬레이션하여 그 결과를 도출하였다.\n- 불확실성 정량화를 통해 복원력 계획과 비상 운영을 지원하는 실용적인 예측 모델 설계 지침을 제공한다.",
+      "tags": [
+        "디지털 트윈",
+        "인프라 고장",
+        "인공지능",
+        "그래프 신경망"
+      ],
+      "topics": [
+        "진단·디지털트윈"
+      ]
+    },
+    {
+      "arxiv_id": "doi:10.1016/j.oceaneng.2026.129485",
+      "title": "Surrogate-assisted reliability based design optimization of offshore wind turbine monopiles accounting for geotechnical uncertainties and frequency constraints",
+      "authors": [
+        "M. Montserrat",
+        "T. Miras",
+        "E. Fekhari",
+        "Marcos Arroyo",
+        "Cormac Reale",
+        "Luke J. Prendergast"
+      ],
+      "summary": "The design of monopile foundations for offshore wind turbines (OWTs) must ensure adequate dynamic performance despite significant geotechnical uncertainty, among other criteria. Offshore fixed-foundation wind turbines commonly operate above the rotor (1P) excitation frequency, making the first natural frequency a critical design parameter. Variability in shallow rock layers, can induce significant shifts in this frequency, potentially increasing fatigue risk. However, current industrial practice often relies on deterministic soil properties, which limits the explicit treatment of reliability in early-stage design. This paper presents a surrogate-assisted framework for uncertainty quantification, reliability assessment, and Reliability-Based Design Optimization (RBDO) of monopile-supported OWT foundations under frequency-based constraints. Gaussian Process surrogate models are used to emulate finite-element simulations, enabling efficient propagation of soil variability and estimation of low failure probabilities associated with dynamic performance. The framework is applied to a case study in which monopile volume is minimized under a probabilistic constraint of the first natural frequency and a deterministic geometric constraint. The study demonstrates the feasibility of integrating probabilistic geotechnical modeling and RBDO into offshore foundation design workflows, and highlights the value of reliability-informed optimization.",
+      "categories": [],
+      "published": "2026-12-03T00:00:00+00:00",
+      "updated": "2026-12-03T00:00:00+00:00",
+      "pdf_url": "",
+      "abs_url": "https://doi.org/10.1016/j.oceaneng.2026.129485",
+      "track": "mech",
+      "slot": "latest",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "s2_url": null,
+      "tldr": null,
+      "matched_keywords": [
+        "surrogate model",
+        "fatigue",
+        "design optimization",
+        "relevance:0.85"
+      ],
+      "affiliations": [
+        "Universitat Politècnica de Catalunya",
+        "International Center for Numerical Methods in Engineering",
+        "University of Bath",
+        "University of Nottingham"
+      ],
+      "source": "openalex",
+      "hf_upvotes": null,
+      "venue": "Ocean Engineering",
+      "title_local": null,
+      "title_ko": "지반 불확실성과 주파수 제약을 고려한 대형 해상풍력 단각말뚝의 대리모델 기반 신뢰성 기반 설계 최적화",
+      "summary_ko": "- 해상풍력발전기 단각말뚝(monopile) 기초는 지반의 불확실성 속에서도 적절한 동적 성능을 유지해야 하는 설계 과제가 존재한다.\n- 기존 산업계는 주로 결정론적(deterministic) 토양 물성을 사용하여 초기 설계 단계에서 명시적인 신뢰성 검토가 제한적이다.\n- 본 논문은 유한요소 시뮬레이션을 대체하는 가우스 과정(Gaussian Process) 대리모델을 활용해 토양 가변성과 실패 확률을 효율적으로 분석한다.\n- 첫 번째 고유진동수 확률적 제약과 기하학적 제약 조건을 만족하면서 단각말뚝의 체적을 최소화하는 최적화 프레임워크를 적용했다.\n- 확률론적 지반 모델링과 신뢰성 기반 설계 최적화(RBDO)의 통합 가능성을 입증하여 향후 해상풍력 기초 설계의 안전성을 높인다.",
+      "tags": [
+        "신뢰성 기반 설계 최적화",
+        "해상풍력 단각말뚝",
+        "가우스 과정 대리모델",
+        "지반 불확실성"
+      ],
+      "topics": [
+        "설계최적화·생성형 설계"
+      ]
+    },
+    {
+      "arxiv_id": "doi:10.3795/ksme-a.2026.50.11.847",
+      "title": "Development of Feature Images Considering Fault Characteristics for Gearbox Condition Classification",
+      "authors": [
+        "Jeong Jun Lee",
+        "Dong Hee Park",
+        "Da Hyeon Ham",
+        "Sang Min Choo",
+        "Byeong-Keun Choi"
+      ],
+      "summary": "본 연구에서는 센서 위치 정보를 진단 과정에 반영한 새로운 이미지 기반 결함 분류 방법을 제안한다. 다수의 센서에서 획득된 진동 신호를 RGB 특징 이미지로 변환하고, 각 센서 위치에서 추출된 시간 영역, 주파수 영역, 켑스트럼 영역 특징을 각각 적색, 녹색, 청색 채널에 매핑하였다. 이를 통해 진단 특징과 공간 정보를 하나의 이미지 내에서 동시에 시각화할 수 있도록 한다. 이후 생성된 특징 이미지를 입력으로 하여 합성곱 신경망(CNN: convolutional neural network)을 학습시켜 복합 결함을 포함한 다양한 결함 상태를 분류하였다. 제안된 방법은 결함 유형과 발생 위치를 직관적으로 식별할 수 있어 해석 가능성과 진단 정확도를 향상시킨다. 여섯 가지 결함 시나리오로 구성된 기어박스 시험 장치를 이용한 실험을 통해 제안 방법이 기존 특징 기반 진단 방법 대비 우수한 성능을 보임을 확인하였다.",
+      "categories": [],
+      "published": "2026-11-23T00:00:00+00:00",
+      "updated": "2026-11-23T00:00:00+00:00",
+      "pdf_url": "",
+      "abs_url": "https://doi.org/10.3795/ksme-a.2026.50.11.847",
+      "track": "kr",
+      "slot": "latest",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "s2_url": null,
+      "tldr": null,
+      "matched_keywords": [
+        "neural network",
+        "relevance:0.85"
+      ],
+      "affiliations": [
+        "Ulsan College",
+        "Gyeongsang National University"
+      ],
+      "source": "openalex_kr",
+      "hf_upvotes": null,
+      "venue": "대한기계학회논문집 A",
+      "title_local": "기어박스 상태 분류를 위한 결함 특성 기반 특징 이미지 개발",
+      "title_ko": "기어박스 상태 분류를 위한 결함 특성 기반 특징 이미지 개발",
+      "summary_ko": "- 다수의 센서에서 수집된 진동 신호를 활용하여 기어박스의 다양한 복합 결함을 효과적으로 분류하는 연구를 수행함.\n- 센서의 위치 정보와 고장 특성을 동시에 반영하기 위해 진동 신호를 RGB 채널 기반의 특징 이미지로 변환하는 방법을 제안함.\n- 시간, 주파수, 켑스트럼 영역에서 추출한 특징을 각각 적색, 녹색, 청색 채널에 매핑하여 하나의 시각적 이미지로 통합함.\n- 생성된 특징 이미지를 합성곱 신경망(CNN)에 입력하여 기어박스의 결함 상태와 발생 위치를 직관적으로 학습 및 분류함.\n- 6가지 결함 시나리오 실험을 통해 기존 방법 대비 우수한 진단 정확도와 높은 해석 가능성을 입증함.",
+      "tags": [
+        "기어박스",
+        "특징 이미지",
+        "합성곱 신경망",
+        "상태 진단"
+      ],
+      "topics": [
+        "진단·디지털트윈"
+      ]
+    }
+  ]
+}
