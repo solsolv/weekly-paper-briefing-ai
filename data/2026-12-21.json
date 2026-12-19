@@ -1,0 +1,513 @@
+{
+  "week_id": "2026-12-21",
+  "generated_at": "2026-12-19T05:50:13.206379+00:00",
+  "publish_at": "2026-12-21T08:00:00+09:00",
+  "site_title": "AI & AI 활용 기계공학 주간 논문 브리핑",
+  "provider": "openai_compat",
+  "impact_lookback_days": 365,
+  "latest_lookback_days": 14,
+  "tracks": {
+    "ai": [
+      {
+        "arxiv_id": "2612.29449",
+        "title": "AMoMo: The Future as a Query for World Motion Models",
+        "authors": [
+          "Xiaoqian Liang",
+          "Hongyuan Chen",
+          "Yongshan Zhu",
+          "Binbin Huang",
+          "Anpei Chen"
+        ],
+        "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across seven test sets, AMoMo lowers the average displacement error to 13.8 cm from 24.7 cm for the strongest baseline, and runs in 0.35 s per prediction. The code and data are available at https://yubel426.github.io/AMoMo",
+        "categories": [
+          "cs.CV"
+        ],
+        "published": "2026-12-17T18:59:59+00:00",
+        "updated": "2026-12-17T18:59:59+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.29449v1",
+        "abs_url": "https://arxiv.org/abs/2612.29449",
+        "track": "ai",
+        "slot": "impact",
+        "citation_count": 0,
+        "influential_citation_count": null,
+        "s2_url": null,
+        "tldr": null,
+        "matched_keywords": [],
+        "affiliations": [],
+        "source": "arxiv",
+        "hf_upvotes": null,
+        "venue": null,
+        "title_local": null,
+        "title_ko": "AMoMo: 월드 모션 모델을 위한 쿼리로서의 미래 예측",
+        "summary_ko": "- 단일 RGB 이미지와 언어 지시어로부터 접촉과 이후의 3D 모션을 예측하는 것은 로봇 공학과 컴퓨터 비전에서 중요한 과제이다.\n- 제안된 AMoMo는 미래의 시점을 쿼리로 활용하여 이미지 속 관측된 토큰의 어텐션을 집계하는 새로운 월드 모션 모델이다.\n- 미래 이미지를 직접 생성하는 과정 없이, 사전 훈련된 비디오 디퓨전 트랜스포머(Video DiT)의 단 한 번의 순방향 연산을 통해 효율적으로 작동한다.\n- 7개의 테스트 세트 평가에서 기존 최고 기준 모델의 평균 변위 오차를 24.7cm에서 13.8cm로 대폭 낮추었으며 예측당 0.35초의 속도를 기록했다.\n- 궤도 감독 학습만으로 디코더와 LoRA 어댑터를 공동 학습하여 높은 정확도와 실시간성을 모두 달성한 뛰어난 모션 예측 기법이다.",
+        "tags": [
+          "컴퓨터 비전",
+          "모션 예측",
+          "디퓨전 모델",
+          "로봇 공학"
+        ],
+        "topics": [
+          "강화학습·로보틱스"
+        ]
+      },
+      {
+        "arxiv_id": "2612.28817",
+        "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+        "authors": [
+          "Haoyuan Chen",
+          "Shuo Liang",
+          "Hexin Wang",
+          "Yixing Ma",
+          "Zhongjie Lao",
+          "Hongzhan Lin",
+          "Enqiao Lu",
+          "Guangyang Wu",
+          "Zeyu Liang",
+          "Meng Luo",
+          "Jinchang Zhang",
+          "Yanlin Li",
+          "Jixian Liu",
+          "Run Liu",
+          "Bolong Feng",
+          "Yi Zhang",
+          "Chongbin Yu",
+          "Wangbo Zhao",
+          "Lei Wang",
+          "Jun Cheng",
+          "Pengfei Zhou"
+        ],
+        "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across harnesses, and emergencies remain largely unsolved (4/240). For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track.",
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ],
+        "published": "2026-12-17T14:40:56+00:00",
+        "updated": "2026-12-17T14:40:56+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.28817v1",
+        "abs_url": "https://arxiv.org/abs/2612.28817",
+        "track": "ai",
+        "slot": "latest",
+        "citation_count": 0,
+        "influential_citation_count": null,
+        "s2_url": null,
+        "tldr": null,
+        "matched_keywords": [],
+        "affiliations": [],
+        "source": "huggingface",
+        "hf_upvotes": 73,
+        "venue": null,
+        "title_local": null,
+        "title_ko": "ARC-AGI-3D: 시뮬레이션된 3D 환경에서 추상적 목표로부터의 작업 실행 벤치마킹",
+        "summary_ko": "- 시각적 상호작용과 추상적 목표를 통해 3D 환경에서 작업을 수행하는 에이전트의 능력을 평가할 필요성이 제기된다.\n- 12개의 장면과 5개의 도메인, 48개의 작업으로 구성된 물리 기반 벤치마크인 ARC-AGI-3D를 새롭게 제안한다.\n- 인지적 의사결정에 집중하는 고수준(High-Level) 트랙과 접촉 물리 기반의 네이티브(Native) 트랙 등 두 가지 제어 축을 활용한다.\n- 실험 결과, 최고 성능의 에이전트는 독립적인 변형 작업의 45.8%를 해결하여 88.1%를 기록한 인간에 비해 크게 뒤처졌다.\n- 규칙 발견과 계획 능력을 측정하는 동시에 비상 상황 해결 등의 과제를 남기며 향후 비주모터 벤치마킹의 기준을 제시한다.",
+        "tags": [
+          "3D 시뮬레이션",
+          "로봇 제어",
+          "벤치마크",
+          "인공지능"
+        ],
+        "topics": [
+          "강화학습·로보틱스"
+        ]
+      }
+    ],
+    "mech": [
+      {
+        "arxiv_id": "doi:10.1002/adfm.75070",
+        "title": "Machine Learning‐Based Inverse Design for Functional Materials: Methods, Challenges, and Engineering Applications",
+        "authors": [
+          "Wei Lin",
+          "Liuchao Jin",
+          "Zhi-Fei Jiang",
+          "Ming-Jing Cai",
+          "Z.-C. Lai",
+          "D. Yurchenko",
+          "Bo Yan",
+          "Sheng-Xi Zhou",
+          "K. Novoselov",
+          "Wei-Hsin Liao",
+          "Shi-Tong Fang"
+        ],
+        "summary": "Inverse design of functional materials—using target performance to guide optimal parameters—provides a powerful alternative to traditional forward methods, especially for complex, high‐dimensional problems. Advances in machine learning (ML) enhance its feasibility through fast surrogate modeling, efficient design‐space exploration, and direct mapping from desired properties to material solutions. This review presents a unified overview of ML‐driven inverse design methodologies, covering topology optimization, direct inverse mapping, and hybrid frameworks. We analyze key ML models, optimization algorithms, and adaptive schemes that tackle challenges including data scarcity and coupled physical constraints. Focusing on diverse functional materials, we highlight and illustrate how ML‐based inverse design is accelerating innovation across diverse classes of materials by rapid generation of microstructures and geometries tailored to specific functionalities, including mechanical and architected materials, acoustic and thermal metamaterials, optical materials, energy functional materials, biomedical and chemical materials. Finally, we outline key challenges and future directions toward autonomous, physics‐integrated, and generative pipelines for advanced functional materials. This review aims to provide a unified foundation for ML‐based inverse design and to guide the development of intelligent discovery pipelines for advanced materials.",
+        "categories": [],
+        "published": "2026-04-09T00:00:00+00:00",
+        "updated": "2026-04-09T00:00:00+00:00",
+        "pdf_url": "",
+        "abs_url": "https://www.semanticscholar.org/paper/77e6999b73813ee47c660be11a0fea18490d02b8",
+        "track": "mech",
+        "slot": "impact",
+        "citation_count": 43,
+        "influential_citation_count": 0,
+        "s2_url": "https://www.semanticscholar.org/paper/77e6999b73813ee47c660be11a0fea18490d02b8",
+        "tldr": null,
+        "matched_keywords": [
+          "machine learning",
+          "surrogate model",
+          "topology optimization",
+          "mechanical",
+          "relevance:0.85"
+        ],
+        "affiliations": [],
+        "source": "s2_search",
+        "hf_upvotes": null,
+        "venue": null,
+        "title_local": null,
+        "title_ko": "기능성 소재를 위한 머신러닝 기반 역설계: 방법론, 과제 및 공학적 응용",
+        "summary_ko": "- 복잡하고 고차원적인 문제 해결을 위해 목표 성능으로 최적의 매개변수를 유도하는 역설계(inverse design)의 필요성이 커지고 있다.\n- 머신러닝(ML) 기술은 빠른 대리 모델링(surrogate modeling)과 효율적인 탐색을 통해 이러한 역설계의 실현 가능성을 크게 높인다.\n- 본 논문은 위상 최적화(topology optimization)와 직접 역매핑 등을 아우르는 머신러닝 기반 역설계 방법론의 통합적 개요를 제시한다.\n- 기계적·열적 메타물재와 에너지 소재 등 다양한 기능성 소재 분야에서 맞춤형 미세구조 생성을 가속화하는 혁신 사례들을 조명한다.\n- 데이터 부족과 물리적 제약 등의 한계를 극복하고 물리 통합형 자율 소재 발견 파이프라인으로 나아갈 미래 방향을 제시한다.",
+        "tags": [
+          "역설계",
+          "기능성 소재",
+          "머신러닝",
+          "위상 최적화"
+        ],
+        "topics": [
+          "설계최적화·생성형 설계"
+        ]
+      },
+      {
+        "arxiv_id": "doi:10.35633/inmateh-80-12",
+        "title": "ROTOR STRUCTURE OPTIMIZATION OF TMR MIXER BASED ON COUPLED FEM-DEM SIMULATION AND RESPONSE SURFACE ANALYSIS",
+        "authors": [
+          "Hui Tian",
+          "Qing-Zheng Ma",
+          "Xin Li",
+          "Peng-Bo Li",
+          "Tong Fu",
+          "Ling Wang",
+          "Hui-Nan Huang"
+        ],
+        "summary": "A collaborative optimization method combining the discrete element method, finite element method, and response surface methodology (DEM–FEM–RSM) was proposed to balance structural strength, lightweight construction, and operating energy requirements in total mixed ration (TMR) mixer rotors. Particle-induced loads obtained from the original-rotor DEM simulation were applied as a common reference load field to FEM models. Five independent design variables were defined from 17 associated dimensions. Sensitivity analysis indicated that the main shaft diameter had the greatest influence on structural mass, the large paddle thickness on equivalent stress, and the small support rod diameter on deformation and equivalent elastic strain. Kriging surrogate models were constructed for the four structural responses and integrated with a multi-objective genetic algorithm. The selected design had a main shaft diameter of 16.66 mm, large and small support rod diameters of 9.708 and 9.284 mm, and large and small paddle thicknesses of 2.197 and 1.793 mm, respectively. Numerical verification showed reductions of 10.89% in structural mass and 61.5% in maximum equivalent stress. At 15 rpm, average shaft mechanical power calculated from DEM torque histories decreased by 6.56%, while similar mixing-uniformity behavior was observed. These findings demonstrated the workflow’s capability under the simulation conditions investigated and provided a reference for rotor design.",
+        "categories": [],
+        "published": "2026-12-31T00:00:00+00:00",
+        "updated": "2026-12-31T00:00:00+00:00",
+        "pdf_url": "https://doi.org/10.35633/inmateh-80-12",
+        "abs_url": "https://www.semanticscholar.org/paper/e0a329468fc755e48fddf657ddc2e2826e02111c",
+        "track": "mech",
+        "slot": "latest",
+        "citation_count": 0,
+        "influential_citation_count": 0,
+        "s2_url": "https://www.semanticscholar.org/paper/e0a329468fc755e48fddf657ddc2e2826e02111c",
+        "tldr": null,
+        "matched_keywords": [
+          "surrogate model",
+          "structural",
+          "finite element",
+          "elastic",
+          "deform",
+          "stress",
+          "mechanical",
+          "relevance:0.85"
+        ],
+        "affiliations": [],
+        "source": "s2_search",
+        "hf_upvotes": null,
+        "venue": null,
+        "title_local": null,
+        "title_ko": "결합 FEM-DEM 시뮬레이션 및 반응표면분석을 기반으로 한 TMR 믹서 로터 구조 최적화",
+        "summary_ko": "- TMR 믹서 로터는 구조적 강도, 경량화, 그리고 운전 에너지 요구량을 동시에 만족하는 최적화 설계가 필수적이다.\n- 이를 위해 이산요소법(DEM), 유한요소법(FEM), 그리고 반응표면방법론(RSM)을 결합한 협력적 최적화 방법론을 제안했다.\n- 초기 로터의 DEM 시뮬레이션으로 얻은 입자 하중을 FEM 모델에 공통 하중 필드로 적용하고 Kriging 대리모델을 구축했다.\n- 그 결과 최적화된 로터는 구조 질량이 10.89% 감소하고 최대 등가 응력은 61.5% 대폭 줄어드는 성능을 보였다.\n- 다중 물리 시뮬레이션 기반의 체계적인 설계 워크플로우를 입증하여 향후 효율적인 농업机械 로터 설계의 기준을 제시한다.",
+        "tags": [
+          "기계공학",
+          "TMR믹서",
+          "다중물리시뮬레이션",
+          "최적화설계"
+        ],
+        "topics": [
+          "설계최적화·생성형 설계",
+          "시뮬레이션·구조해석"
+        ]
+      }
+    ],
+    "kr": [
+      {
+        "arxiv_id": "doi:10.7735/ksmte.2026.35.5.381",
+        "title": "Depth-Noise-Robust 5-DOF Robotic Grasping of Metallic Objects Using Synthetic Depth Data",
+        "authors": [
+          "Minsoo Oh",
+          "Jaehak Lee"
+        ],
+        "summary": "Metallic objects with specular surfaces induce severe optical noise in depth sensors, degrading the reliability of vision-based robotic grasping. This paper proposes a five-degree-of-freedom (5-DOF) grasping framework that is robust to such optical noise, using synthetic depth data generated by a physical sensor noise model. Using the SAPIEN simulator, depth images are rendered through an active stereo sensor model combined with the Landau et al. noise model to reproduce reflection noise on metallic surfaces. A grasp-quality convolutional neural network is trained on this dataset, and the conventional top-down grasp is extended to 5-DOF by adding tilt about the grasp axis based on wrench space invariance. Real-world experiments on ten objects at three tilt angles demonstrate that the proposed method achieves an overall grasp success rate of 90.4%. Additionally, it reliably grasps wall-adjacent objects inaccessible to vertical approaches.",
+        "categories": [],
+        "published": "2026-10-15T00:00:00+00:00",
+        "updated": "2026-10-15T00:00:00+00:00",
+        "pdf_url": "",
+        "abs_url": "https://doi.org/10.7735/ksmte.2026.35.5.381",
+        "track": "kr",
+        "slot": "latest",
+        "citation_count": 0,
+        "influential_citation_count": 0,
+        "s2_url": null,
+        "tldr": null,
+        "matched_keywords": [
+          "neural network",
+          "relevance:0.90"
+        ],
+        "affiliations": [
+          "Korea Institute of Industrial Technology"
+        ],
+        "source": "openalex_kr",
+        "hf_upvotes": null,
+        "venue": "한국생산제조학회지",
+        "title_local": "센서 노이즈에 강건한 합성 깊이 데이터 기반 금속 물체의 5자유도 로봇파지 기술 개발",
+        "title_ko": "센서 노이즈에 강건한 합성 깊이 데이터 기반 금속 물체의 5자유도 로봇파지 기술 개발",
+        "summary_ko": "- 금속 물체의 반사 특성은 깊이 센서(depth sensor)에 심각한 광학 노이즈를 유발하여 비전 기반 로봇 그리핑의 신뢰성을 떨어뜨린다.\n- 본 논문에서는 물리적 센서 노이즈 모델을 통해 생성된 합성 깊이 데이터를 활용해, 이러한 광학 노이즈에 강인한 5자유도(5-DOF) 그리핑 프레임워크를 제안한다.\n- SAPIEN 시뮬레이터와 란다우(Landau) 노이즈 모델을 결합하여 금속 표면의 반사 노이즈를 재현하고, 이를 통해 그리프 품질 합성곱 신경망을 학습시켰다.\n- 10개의 물체를 대상으로 세 가지 기울기 각도에서 진행한 실제 실험 결과, 제안하는 방법은 90.4%의 전체 그리프 성공률을 달성했다.\n- 수직 접근이 불가능한 벽 인접 물체까지 신뢰성 있게 파지할 수 있음을 입증하며, 실제 환경 적용 가능성을 높였다.",
+        "tags": [
+          "로봇 그리핑",
+          "깊이 노이즈",
+          "합성 데이터",
+          "기계학습"
+        ],
+        "topics": [
+          "설계최적화·생성형 설계"
+        ]
+      }
+    ]
+  },
+  "papers": [
+    {
+      "arxiv_id": "2612.29449",
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "authors": [
+        "Xiaoqian Liang",
+        "Hongyuan Chen",
+        "Yongshan Zhu",
+        "Binbin Huang",
+        "Anpei Chen"
+      ],
+      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across seven test sets, AMoMo lowers the average displacement error to 13.8 cm from 24.7 cm for the strongest baseline, and runs in 0.35 s per prediction. The code and data are available at https://yubel426.github.io/AMoMo",
+      "categories": [
+        "cs.CV"
+      ],
+      "published": "2026-12-17T18:59:59+00:00",
+      "updated": "2026-12-17T18:59:59+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.29449v1",
+      "abs_url": "https://arxiv.org/abs/2612.29449",
+      "track": "ai",
+      "slot": "impact",
+      "citation_count": 0,
+      "influential_citation_count": null,
+      "s2_url": null,
+      "tldr": null,
+      "matched_keywords": [],
+      "affiliations": [],
+      "source": "arxiv",
+      "hf_upvotes": null,
+      "venue": null,
+      "title_local": null,
+      "title_ko": "AMoMo: 월드 모션 모델을 위한 쿼리로서의 미래 예측",
+      "summary_ko": "- 단일 RGB 이미지와 언어 지시어로부터 접촉과 이후의 3D 모션을 예측하는 것은 로봇 공학과 컴퓨터 비전에서 중요한 과제이다.\n- 제안된 AMoMo는 미래의 시점을 쿼리로 활용하여 이미지 속 관측된 토큰의 어텐션을 집계하는 새로운 월드 모션 모델이다.\n- 미래 이미지를 직접 생성하는 과정 없이, 사전 훈련된 비디오 디퓨전 트랜스포머(Video DiT)의 단 한 번의 순방향 연산을 통해 효율적으로 작동한다.\n- 7개의 테스트 세트 평가에서 기존 최고 기준 모델의 평균 변위 오차를 24.7cm에서 13.8cm로 대폭 낮추었으며 예측당 0.35초의 속도를 기록했다.\n- 궤도 감독 학습만으로 디코더와 LoRA 어댑터를 공동 학습하여 높은 정확도와 실시간성을 모두 달성한 뛰어난 모션 예측 기법이다.",
+      "tags": [
+        "컴퓨터 비전",
+        "모션 예측",
+        "디퓨전 모델",
+        "로봇 공학"
+      ],
+      "topics": [
+        "강화학습·로보틱스"
+      ]
+    },
+    {
+      "arxiv_id": "2612.28817",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "authors": [
+        "Haoyuan Chen",
+        "Shuo Liang",
+        "Hexin Wang",
+        "Yixing Ma",
+        "Zhongjie Lao",
+        "Hongzhan Lin",
+        "Enqiao Lu",
+        "Guangyang Wu",
+        "Zeyu Liang",
+        "Meng Luo",
+        "Jinchang Zhang",
+        "Yanlin Li",
+        "Jixian Liu",
+        "Run Liu",
+        "Bolong Feng",
+        "Yi Zhang",
+        "Chongbin Yu",
+        "Wangbo Zhao",
+        "Lei Wang",
+        "Jun Cheng",
+        "Pengfei Zhou"
+      ],
+      "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across harnesses, and emergencies remain largely unsolved (4/240). For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track.",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "published": "2026-12-17T14:40:56+00:00",
+      "updated": "2026-12-17T14:40:56+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.28817v1",
+      "abs_url": "https://arxiv.org/abs/2612.28817",
+      "track": "ai",
+      "slot": "latest",
+      "citation_count": 0,
+      "influential_citation_count": null,
+      "s2_url": null,
+      "tldr": null,
+      "matched_keywords": [],
+      "affiliations": [],
+      "source": "huggingface",
+      "hf_upvotes": 73,
+      "venue": null,
+      "title_local": null,
+      "title_ko": "ARC-AGI-3D: 시뮬레이션된 3D 환경에서 추상적 목표로부터의 작업 실행 벤치마킹",
+      "summary_ko": "- 시각적 상호작용과 추상적 목표를 통해 3D 환경에서 작업을 수행하는 에이전트의 능력을 평가할 필요성이 제기된다.\n- 12개의 장면과 5개의 도메인, 48개의 작업으로 구성된 물리 기반 벤치마크인 ARC-AGI-3D를 새롭게 제안한다.\n- 인지적 의사결정에 집중하는 고수준(High-Level) 트랙과 접촉 물리 기반의 네이티브(Native) 트랙 등 두 가지 제어 축을 활용한다.\n- 실험 결과, 최고 성능의 에이전트는 독립적인 변형 작업의 45.8%를 해결하여 88.1%를 기록한 인간에 비해 크게 뒤처졌다.\n- 규칙 발견과 계획 능력을 측정하는 동시에 비상 상황 해결 등의 과제를 남기며 향후 비주모터 벤치마킹의 기준을 제시한다.",
+      "tags": [
+        "3D 시뮬레이션",
+        "로봇 제어",
+        "벤치마크",
+        "인공지능"
+      ],
+      "topics": [
+        "강화학습·로보틱스"
+      ]
+    },
+    {
+      "arxiv_id": "doi:10.1002/adfm.75070",
+      "title": "Machine Learning‐Based Inverse Design for Functional Materials: Methods, Challenges, and Engineering Applications",
+      "authors": [
+        "Wei Lin",
+        "Liuchao Jin",
+        "Zhi-Fei Jiang",
+        "Ming-Jing Cai",
+        "Z.-C. Lai",
+        "D. Yurchenko",
+        "Bo Yan",
+        "Sheng-Xi Zhou",
+        "K. Novoselov",
+        "Wei-Hsin Liao",
+        "Shi-Tong Fang"
+      ],
+      "summary": "Inverse design of functional materials—using target performance to guide optimal parameters—provides a powerful alternative to traditional forward methods, especially for complex, high‐dimensional problems. Advances in machine learning (ML) enhance its feasibility through fast surrogate modeling, efficient design‐space exploration, and direct mapping from desired properties to material solutions. This review presents a unified overview of ML‐driven inverse design methodologies, covering topology optimization, direct inverse mapping, and hybrid frameworks. We analyze key ML models, optimization algorithms, and adaptive schemes that tackle challenges including data scarcity and coupled physical constraints. Focusing on diverse functional materials, we highlight and illustrate how ML‐based inverse design is accelerating innovation across diverse classes of materials by rapid generation of microstructures and geometries tailored to specific functionalities, including mechanical and architected materials, acoustic and thermal metamaterials, optical materials, energy functional materials, biomedical and chemical materials. Finally, we outline key challenges and future directions toward autonomous, physics‐integrated, and generative pipelines for advanced functional materials. This review aims to provide a unified foundation for ML‐based inverse design and to guide the development of intelligent discovery pipelines for advanced materials.",
+      "categories": [],
+      "published": "2026-04-09T00:00:00+00:00",
+      "updated": "2026-04-09T00:00:00+00:00",
+      "pdf_url": "",
+      "abs_url": "https://www.semanticscholar.org/paper/77e6999b73813ee47c660be11a0fea18490d02b8",
+      "track": "mech",
+      "slot": "impact",
+      "citation_count": 43,
+      "influential_citation_count": 0,
+      "s2_url": "https://www.semanticscholar.org/paper/77e6999b73813ee47c660be11a0fea18490d02b8",
+      "tldr": null,
+      "matched_keywords": [
+        "machine learning",
+        "surrogate model",
+        "topology optimization",
+        "mechanical",
+        "relevance:0.85"
+      ],
+      "affiliations": [],
+      "source": "s2_search",
+      "hf_upvotes": null,
+      "venue": null,
+      "title_local": null,
+      "title_ko": "기능성 소재를 위한 머신러닝 기반 역설계: 방법론, 과제 및 공학적 응용",
+      "summary_ko": "- 복잡하고 고차원적인 문제 해결을 위해 목표 성능으로 최적의 매개변수를 유도하는 역설계(inverse design)의 필요성이 커지고 있다.\n- 머신러닝(ML) 기술은 빠른 대리 모델링(surrogate modeling)과 효율적인 탐색을 통해 이러한 역설계의 실현 가능성을 크게 높인다.\n- 본 논문은 위상 최적화(topology optimization)와 직접 역매핑 등을 아우르는 머신러닝 기반 역설계 방법론의 통합적 개요를 제시한다.\n- 기계적·열적 메타물재와 에너지 소재 등 다양한 기능성 소재 분야에서 맞춤형 미세구조 생성을 가속화하는 혁신 사례들을 조명한다.\n- 데이터 부족과 물리적 제약 등의 한계를 극복하고 물리 통합형 자율 소재 발견 파이프라인으로 나아갈 미래 방향을 제시한다.",
+      "tags": [
+        "역설계",
+        "기능성 소재",
+        "머신러닝",
+        "위상 최적화"
+      ],
+      "topics": [
+        "설계최적화·생성형 설계"
+      ]
+    },
+    {
+      "arxiv_id": "doi:10.35633/inmateh-80-12",
+      "title": "ROTOR STRUCTURE OPTIMIZATION OF TMR MIXER BASED ON COUPLED FEM-DEM SIMULATION AND RESPONSE SURFACE ANALYSIS",
+      "authors": [
+        "Hui Tian",
+        "Qing-Zheng Ma",
+        "Xin Li",
+        "Peng-Bo Li",
+        "Tong Fu",
+        "Ling Wang",
+        "Hui-Nan Huang"
+      ],
+      "summary": "A collaborative optimization method combining the discrete element method, finite element method, and response surface methodology (DEM–FEM–RSM) was proposed to balance structural strength, lightweight construction, and operating energy requirements in total mixed ration (TMR) mixer rotors. Particle-induced loads obtained from the original-rotor DEM simulation were applied as a common reference load field to FEM models. Five independent design variables were defined from 17 associated dimensions. Sensitivity analysis indicated that the main shaft diameter had the greatest influence on structural mass, the large paddle thickness on equivalent stress, and the small support rod diameter on deformation and equivalent elastic strain. Kriging surrogate models were constructed for the four structural responses and integrated with a multi-objective genetic algorithm. The selected design had a main shaft diameter of 16.66 mm, large and small support rod diameters of 9.708 and 9.284 mm, and large and small paddle thicknesses of 2.197 and 1.793 mm, respectively. Numerical verification showed reductions of 10.89% in structural mass and 61.5% in maximum equivalent stress. At 15 rpm, average shaft mechanical power calculated from DEM torque histories decreased by 6.56%, while similar mixing-uniformity behavior was observed. These findings demonstrated the workflow’s capability under the simulation conditions investigated and provided a reference for rotor design.",
+      "categories": [],
+      "published": "2026-12-31T00:00:00+00:00",
+      "updated": "2026-12-31T00:00:00+00:00",
+      "pdf_url": "https://doi.org/10.35633/inmateh-80-12",
+      "abs_url": "https://www.semanticscholar.org/paper/e0a329468fc755e48fddf657ddc2e2826e02111c",
+      "track": "mech",
+      "slot": "latest",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "s2_url": "https://www.semanticscholar.org/paper/e0a329468fc755e48fddf657ddc2e2826e02111c",
+      "tldr": null,
+      "matched_keywords": [
+        "surrogate model",
+        "structural",
+        "finite element",
+        "elastic",
+        "deform",
+        "stress",
+        "mechanical",
+        "relevance:0.85"
+      ],
+      "affiliations": [],
+      "source": "s2_search",
+      "hf_upvotes": null,
+      "venue": null,
+      "title_local": null,
+      "title_ko": "결합 FEM-DEM 시뮬레이션 및 반응표면분석을 기반으로 한 TMR 믹서 로터 구조 최적화",
+      "summary_ko": "- TMR 믹서 로터는 구조적 강도, 경량화, 그리고 운전 에너지 요구량을 동시에 만족하는 최적화 설계가 필수적이다.\n- 이를 위해 이산요소법(DEM), 유한요소법(FEM), 그리고 반응표면방법론(RSM)을 결합한 협력적 최적화 방법론을 제안했다.\n- 초기 로터의 DEM 시뮬레이션으로 얻은 입자 하중을 FEM 모델에 공통 하중 필드로 적용하고 Kriging 대리모델을 구축했다.\n- 그 결과 최적화된 로터는 구조 질량이 10.89% 감소하고 최대 등가 응력은 61.5% 대폭 줄어드는 성능을 보였다.\n- 다중 물리 시뮬레이션 기반의 체계적인 설계 워크플로우를 입증하여 향후 효율적인 농업机械 로터 설계의 기준을 제시한다.",
+      "tags": [
+        "기계공학",
+        "TMR믹서",
+        "다중물리시뮬레이션",
+        "최적화설계"
+      ],
+      "topics": [
+        "설계최적화·생성형 설계",
+        "시뮬레이션·구조해석"
+      ]
+    },
+    {
+      "arxiv_id": "doi:10.7735/ksmte.2026.35.5.381",
+      "title": "Depth-Noise-Robust 5-DOF Robotic Grasping of Metallic Objects Using Synthetic Depth Data",
+      "authors": [
+        "Minsoo Oh",
+        "Jaehak Lee"
+      ],
+      "summary": "Metallic objects with specular surfaces induce severe optical noise in depth sensors, degrading the reliability of vision-based robotic grasping. This paper proposes a five-degree-of-freedom (5-DOF) grasping framework that is robust to such optical noise, using synthetic depth data generated by a physical sensor noise model. Using the SAPIEN simulator, depth images are rendered through an active stereo sensor model combined with the Landau et al. noise model to reproduce reflection noise on metallic surfaces. A grasp-quality convolutional neural network is trained on this dataset, and the conventional top-down grasp is extended to 5-DOF by adding tilt about the grasp axis based on wrench space invariance. Real-world experiments on ten objects at three tilt angles demonstrate that the proposed method achieves an overall grasp success rate of 90.4%. Additionally, it reliably grasps wall-adjacent objects inaccessible to vertical approaches.",
+      "categories": [],
+      "published": "2026-10-15T00:00:00+00:00",
+      "updated": "2026-10-15T00:00:00+00:00",
+      "pdf_url": "",
+      "abs_url": "https://doi.org/10.7735/ksmte.2026.35.5.381",
+      "track": "kr",
+      "slot": "latest",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "s2_url": null,
+      "tldr": null,
+      "matched_keywords": [
+        "neural network",
+        "relevance:0.90"
+      ],
+      "affiliations": [
+        "Korea Institute of Industrial Technology"
+      ],
+      "source": "openalex_kr",
+      "hf_upvotes": null,
+      "venue": "한국생산제조학회지",
+      "title_local": "센서 노이즈에 강건한 합성 깊이 데이터 기반 금속 물체의 5자유도 로봇파지 기술 개발",
+      "title_ko": "센서 노이즈에 강건한 합성 깊이 데이터 기반 금속 물체의 5자유도 로봇파지 기술 개발",
+      "summary_ko": "- 금속 물체의 반사 특성은 깊이 센서(depth sensor)에 심각한 광학 노이즈를 유발하여 비전 기반 로봇 그리핑의 신뢰성을 떨어뜨린다.\n- 본 논문에서는 물리적 센서 노이즈 모델을 통해 생성된 합성 깊이 데이터를 활용해, 이러한 광학 노이즈에 강인한 5자유도(5-DOF) 그리핑 프레임워크를 제안한다.\n- SAPIEN 시뮬레이터와 란다우(Landau) 노이즈 모델을 결합하여 금속 표면의 반사 노이즈를 재현하고, 이를 통해 그리프 품질 합성곱 신경망을 학습시켰다.\n- 10개의 물체를 대상으로 세 가지 기울기 각도에서 진행한 실제 실험 결과, 제안하는 방법은 90.4%의 전체 그리프 성공률을 달성했다.\n- 수직 접근이 불가능한 벽 인접 물체까지 신뢰성 있게 파지할 수 있음을 입증하며, 실제 환경 적용 가능성을 높였다.",
+      "tags": [
+        "로봇 그리핑",
+        "깊이 노이즈",
+        "합성 데이터",
+        "기계학습"
+      ],
+      "topics": [
+        "설계최적화·생성형 설계"
+      ]
+    }
+  ]
+}
