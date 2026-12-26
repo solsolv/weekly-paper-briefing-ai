@@ -1,0 +1,563 @@
+{
+  "week_id": "2026-12-28",
+  "generated_at": "2026-12-26T06:38:59.650059+00:00",
+  "publish_at": "2026-12-28T08:00:00+09:00",
+  "site_title": "AI & AI 활용 기계공학 주간 논문 브리핑",
+  "provider": "openai_compat",
+  "impact_lookback_days": 365,
+  "latest_lookback_days": 14,
+  "tracks": {
+    "ai": [
+      {
+        "arxiv_id": "2612.41064",
+        "title": "Geometry-First Pretraining: Distilling Environment-Invariant Skeleton Structure into Lightweight Convolutional WiFi CSI Encoders for Cross-Environment Activity Recognition",
+        "authors": [
+          "Lei Wang"
+        ],
+        "summary": "Cross-environment deployment is a central WiFi CSI bottleneck: on MMFi (27 categories, four environments), within-domain accuracy is 0.9386 while zero-shot leave-one-environment-out (LODO) collapses to 0.2471. A three-modality attribution localizes the failure to the CSI observation layer: action semantics are environment-invariant (skeleton 0.9973 LODO, mmWave 0.5185, CSI 0.2471), and two falsifications close the zero-label route. Our alternative is geometry-first pretraining: regress pelvis-relative skeleton descriptors, freeze the encoder, rebind a linear readout on K labeled samples. On lightweight convolutional students, a paired five-seed protocol gives 0.419 at K=10 against 0.339 supervised (+8.07+/-0.20 pp, 5/5 seeds) for pretraining-seen target-room subjects; disjoint subjects leave +2.65 pp. The gain is family-scoped, not capacity-scoped: a stronger ResNet2D student reverses it (-2.26+/-0.39 pp, 5/5 seeds), a Transformer backbone is inconclusive, and a capacity scan confirms the sign follows family. A single 256-d model trails a five-backbone supervised ensemble by 0.38 pp at K=10 (within a pre-registered +/-0.5 pp margin, though not equivalent), exceeds it by +1.99 and +4.36 pp at K=20/40, and reaches 0.4860 with five distilled encoders, above the eleven-member pool (0.4519); the gain holds at every K (Bonferroni p<=0.017) and target composition. The recipe: distill geometry where annotation exists; freeze; rebind the readout where it does not.",
+        "categories": [
+          "cs.LG"
+        ],
+        "published": "2026-12-24T14:41:40+00:00",
+        "updated": "2026-12-24T14:41:40+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.41064v1",
+        "abs_url": "https://arxiv.org/abs/2612.41064",
+        "track": "ai",
+        "slot": "impact",
+        "citation_count": 1,
+        "influential_citation_count": 1,
+        "s2_url": "https://www.semanticscholar.org/paper/ba8cea5078a4131ca845d43c62d99e7ba9e2c553",
+        "tldr": "Cross-environment deployment is a central WiFi CSI bottleneck: on MMFi, within-domain accuracy is 0.9386 while zero-shot leave-one-environment-out (LODO) collapses to 0.2471, and a three-modality attribution localizes the failure to the CSI observation layer.",
+        "matched_keywords": [],
+        "affiliations": [],
+        "source": "arxiv",
+        "hf_upvotes": null,
+        "venue": null,
+        "title_local": null,
+        "title_ko": "지오메트리 우선 사전학습: 환경 불변 골격 구조의 증류를 통한 경량 CNN 기반 WiFi CSI 인코더의 크로스 환경 행동 인식",
+        "summary_ko": "- WiFi 채널 상태 정보(CSI) 기반의 행동 인식은 동일 도메인에서 높은 정확도를 보이지만 환경이 바뀌면 성능이 급격히 저하되는 한계가 있음.\n- 행동 의미 자체는 환경에 불변한다는 점에 착안하여, 골격(skeleton) 구조의 기하학적 정보를 먼저 학습하는 '지오메트리 우선 사전학습' 기법을 제안함.\n- 골격 기술자(descriptor)를 회귀하도록 인코더를 사전학습 후 동결하고, 타겟 환경의 적은 레이블 샘플(K)로 선형 판독기를 재결합하여 작동함.\n- 소수의 샘플(K=10)을 사용한 실험에서 제안하는 사전학습 모델이 기존 지도학습 방식보다 우수한 성능을 기록하며 뛰어난 일반화 능력을 입증함.\n- 경량화된 구조에서 특히 큰 성능 향상을 보이며, 적은 데이터로도 다중 백본 앙상블을 능가하는 효율적이고 강력한 크로스 환경 인식 방식을 제시함.",
+        "tags": [
+          "기계공학",
+          "AI",
+          "WiFi CSI",
+          "행동 인식"
+        ],
+        "topics": [
+          "학습이론·최적화·경량화"
+        ]
+      },
+      {
+        "arxiv_id": "2612.41450",
+        "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+        "authors": [
+          "Yuxuan Zhang",
+          "Haoxiang Cao",
+          "Weicheng Gu",
+          "Weichu Xie",
+          "Hao Zhang",
+          "Yiwen Xie",
+          "Zhishang Xiang",
+          "Junwen Miao",
+          "Dingjie Song",
+          "Zining Huang",
+          "Liya Zhu",
+          "Jiarong Liang",
+          "Cong Wei",
+          "Rui-Jie Zhu",
+          "Ruoxi Ning",
+          "Haohang Huang",
+          "Xuan Lu",
+          "Wenlong Deng",
+          "Jingzhe Ding",
+          "Yifu Luo",
+          "Zehao Jin",
+          "Zelin Zhao",
+          "Hao Yu",
+          "Shukai Liu",
+          "Siwei Wu",
+          "Zhiheng Lyu",
+          "Jiajun Shi",
+          "Yu Wang",
+          "Yueyang Wang",
+          "Yuxuan Wu",
+          "Jingyuan Zhang",
+          "Han Zhou",
+          "Penghui Du",
+          "Xingwei Qu",
+          "Haodong Duan",
+          "Ziyang Wu",
+          "Cheng Luo",
+          "Jun Feng",
+          "Yuyu Zhang",
+          "Mohan Zhang",
+          "Xiaoyu Shen",
+          "Yaxin Du",
+          "Chengyi Yang",
+          "Zhiling Yan",
+          "Yuwen Li",
+          "Haotian Luo",
+          "Xian Wu",
+          "Jiajun Wu",
+          "Shaoyong Li",
+          "Yipeng Zhu",
+          "Zhengkang Guo",
+          "Tuney Zheng",
+          "Jian Yang",
+          "Yuhao Wu",
+          "Chenghua Lin",
+          "Ge Zhang",
+          "Dongfu Jiang",
+          "Ping Nie",
+          "Rui Meng",
+          "Wenhu Chen",
+          "Shen Yan",
+          "Kelsey R. Allen"
+        ],
+        "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+        "categories": [
+          "cs.CL"
+        ],
+        "published": "2026-12-24T18:59:37+00:00",
+        "updated": "2026-12-24T18:59:37+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.41450v1",
+        "abs_url": "https://arxiv.org/abs/2612.41450",
+        "track": "ai",
+        "slot": "latest",
+        "citation_count": null,
+        "influential_citation_count": null,
+        "s2_url": null,
+        "tldr": null,
+        "matched_keywords": [],
+        "affiliations": [],
+        "source": "huggingface",
+        "hf_upvotes": 103,
+        "venue": null,
+        "title_local": null,
+        "title_ko": "RSIBench: AI 에이전트가 자신의 하니스(harness)를 스스로 개선할 수 있는가?",
+        "summary_ko": "- 언어 모델의 맥락과 도구 활용 방식을 결정하는 하니스를 진화시켜 재귀적 자기 개선(RSI)을 구현하려는 시도가 주목받고 있다.\n- AI 에이전트가 학습 작업을 바탕으로 자신의 오픈소스 Pi 하니스를 직접 수정하고 평가하는 벤치마크인 RSIBench를 새롭게 제안한다.\n- 모델 가중치는 고정한 상태로 에이전트가 작업 궤적을 활용해 하니스를 수정하며, 성능이 향상되면 다음 라운드의 하니스로 교체한다.\n- 실험 결과 Claude Opus는 보지 못한 작업에서 8.33%포인트의 성능 향상을 보인 반면, GPT-5.5는 도메인에 따라 편차가 크고 일반화에 한계를 보였다.\n- 보지 못한 작업에 대한 일반화 평가의 중요성을 강조하며, 모델이 자신의 하니스를 개선하는지 검증할 수 있는 실증적 테스트베트를 제공한다.",
+        "tags": [
+          "인공지능 에이전트",
+          "자기 개선",
+          "벤치마크",
+          "언어 모델"
+        ],
+        "topics": [
+          "LLM·생성형·에이전트"
+        ]
+      }
+    ],
+    "mech": [
+      {
+        "arxiv_id": "doi:10.30574/gjeta.2025.25.3.0349",
+        "title": "AI-Driven Predictive Maintenance and Process Optimization in Manufacturing Systems Using Machine Learning and Sensor Analytics",
+        "authors": [
+          "Arafat Bin Fazle"
+        ],
+        "summary": "Predictive maintenance and process optimization are critical components in modern manufacturing systems. This paper explores the application of AI-driven predictive maintenance and machine learning techniques in optimizing manufacturing processes using sensor analytics. The proposed methodology is inspired by the \"Edge-Based Predictive Maintenance for Subsonic Wind Tunnel Systems Using Sensor Analytics and Machine Learning\" paper, which emphasizes the use of real-time sensor data, machine learning algorithms, and edge computing for effective predictive maintenance. By implementing this methodology in manufacturing systems, the paper highlights how machine learning models can predict machine failures, optimize process parameters, and reduce downtime. A case study focusing on a manufacturing plant’s production line is analyzed to demonstrate the effectiveness of the proposed solution.",
+        "categories": [],
+        "published": "2025-12-31T00:00:00+00:00",
+        "updated": "2025-12-31T00:00:00+00:00",
+        "pdf_url": "https://gjeta.com/sites/default/files/GJETA-2025-0349.pdf",
+        "abs_url": "https://doi.org/10.30574/gjeta.2025.25.3.0349",
+        "track": "mech",
+        "slot": "impact",
+        "citation_count": 79,
+        "influential_citation_count": 0,
+        "s2_url": null,
+        "tldr": null,
+        "matched_keywords": [
+          "machine learning",
+          "predictive maintenance",
+          "relevance:0.85"
+        ],
+        "affiliations": [
+          "Lamar University"
+        ],
+        "source": "openalex",
+        "hf_upvotes": null,
+        "venue": "Global Journal of Engineering and Technology Advances",
+        "title_local": null,
+        "title_ko": "머신러닝과 센서 분석을 활용한 제조 시스템의 AI 기반 예측 유지보수 및 공정 최적화",
+        "summary_ko": "- 현대 제조 시스템에서 설비의 예측 유지보수와 공정 최적화는 생산 효율성과 직결되는 매우 핵심적인 요소이다.\n- 본 연구는 실시간 센서 데이터와 엣지 컴퓨팅을 결합하여 제조 공정을 개선하는 머신러닝 기반의 방법론을 탐구한다.\n- 아 subsonic 윈드 터널 시스템의 선행 연구에서 영감을 받아, 실제 현장의 센서 분석을 통해 기계 고장을 예측한다.\n- 실제 제조 공장의 생산 라인을 대상으로 한 사례 연구를 통해 제안된 솔루션의 높은 효과성과 실효성을 입증하였다.\n- 머신러닝 모델을 활용해 기계 고장을 사전에 예측하고 다운타임을 줄여 제조 공정의 전반적인 효율성을 크게 향상시킨다.",
+        "tags": [
+          "예측 유지보수",
+          "머신러닝",
+          "센서 분석",
+          "공정 최적화"
+        ],
+        "topics": [
+          "진단·디지털트윈"
+        ]
+      },
+      {
+        "arxiv_id": "doi:10.1016/j.matdes.2026.117816",
+        "title": "Natural frequency prediction of arbitrary pixel-represented cantilever plates via convolutional neural networks: A large-scale study with uncertainty quantification",
+        "authors": [
+          "A. Jafarzadeh Jazi",
+          "R. Tikani",
+          "Samaneh Hosseini Semnani",
+          "S. Ziaei-Rad"
+        ],
+        "summary": "Predicting the dynamic response of non-canonical mechanical components using traditional numerical methods is computationally prohibitive. This study presents a data-driven framework based on Convolutional Neural Networks (CNNs) to forecast the first five natural frequencies of cantilever plates with diverse geometries represented within a fixed 12 × 4 binary grid. Continuous geometries are encoded as binary image matrices that preserve spatial orientation and mass distribution relative to the fixed boundary. The framework is trained and evaluated using a dataset of 178,050 unique samples, each comprising a binary geometric representation and its corresponding first five natural frequencies computed through finite element analysis. The effects of CNN architecture and training loss functions on prediction accuracy are investigated, with the selected configuration excluding pooling layers. Models optimized with Mean Absolute Error loss outperform those using MSE or Huber. On unseen test cases, the framework achieves exceptional accuracy (R 2 > 0.99) with consistent relative error. Residual analysis shows negligible bias (<0.14%) and tight uncertainty bounds (<2.28%) at 95% confidence. Epistemic uncertainty quantification reveals that Deep Ensembles yield more reliable confidence intervals than Monte Carlo Dropout, establishing the method as a fast, high-fidelity surrogate for conventional finite element analysis in complex structural design.",
+        "categories": [],
+        "published": "2027-01-01T00:00:00+00:00",
+        "updated": "2027-01-01T00:00:00+00:00",
+        "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0264127526023920/pdf",
+        "abs_url": "https://www.semanticscholar.org/paper/908304811163ccfe43b2ddb2089af00e8e18ac0d",
+        "track": "mech",
+        "slot": "latest",
+        "citation_count": 0,
+        "influential_citation_count": 0,
+        "s2_url": "https://www.semanticscholar.org/paper/908304811163ccfe43b2ddb2089af00e8e18ac0d",
+        "tldr": null,
+        "matched_keywords": [
+          "neural network",
+          "data-driven",
+          "structural",
+          "finite element",
+          "mechanical",
+          "relevance:0.85"
+        ],
+        "affiliations": [],
+        "source": "s2_search",
+        "hf_upvotes": null,
+        "venue": null,
+        "title_local": null,
+        "title_ko": "합성곱 신경망과 불확실성 정량화를 활용한 임의의 픽셀 표현 캔틸레버 판의 고유 진동수 예측",
+        "summary_ko": "- 비정형 기계 부품의 동적 응답을 전통적 수치 해석으로 예측하는 것은 과도한 연산 비용이 소모되는 한계가 있다.\n- 고정된 이진 격자 내 다양한 형상의 캔틸레버 판(cantilever plate)의 고유 진동수를 예측하기 위해 합성곱 신경망 기반의 프레임워크를 제안한다.\n- 연속적 형상을 공간 배치를 보존하는 이진 이미지 행렬로 부호화하고, 17만 개 이상의 유한요소 해석 데이터셋으로 모델을 학습 및 평가했다.\n- 평균 절대 오차 손실 함수로 최적화된 풀링 층이 없는 모델은 미지의 테스트 케이스에서 0.99를 초과하는 높은 결정계수(R2)를 달성했다.\n- 딥 앙상블을 통한 불확실성 정량화로 기존 유한요소 해석을 대체할 빠르고 신뢰성 높은 대리 모델로서의 가능성을 입증했다.",
+        "tags": [
+          "합성곱 신경망",
+          "기계공학",
+          "고유 진동수",
+          "딥러닝"
+        ],
+        "topics": [
+          "시뮬레이션·구조해석"
+        ]
+      }
+    ],
+    "kr": [
+      {
+        "arxiv_id": "doi:10.7735/ksmte.2026.35.6.557",
+        "title": "Anomaly Detection of Hydraulic Components in Construction Equipment Using Fused Temperature Statistics and CNN Features",
+        "authors": [
+          "Chayeop Kim",
+          "Soonhwan Kwon",
+          "Insik Choi",
+          "Minjun Kim",
+          "Junho Baek",
+          "Young-Ho Seo",
+          "Byeonghee Kim"
+        ],
+        "summary": "This study proposes an anomaly detection method for hydraulic components in construction equipment by combining temperature statistics and convolutional neural network features. Unlike previous methods using temperature statistics from high-temperature regions of interest, the proposed method extracts whole-map statistics, multiscale regional maxima, local temperature contrasts, and features from a pretrained ResNet18. A one-class support vector machine is trained for each component using only normal data. Evaluations are performed using normal thermal maps and synthetic local and global heating data from an excavator and a crane. The proposed method achieves the highest accuracy and F1 scores among the compared configurations. Accuracy increases from 77.0% to 92.4% for the excavator and from 75.5% to 84.9% for the crane. False positive rates decrease from 62.3% to 1.1% and from 37.7% to 20.9%, respectively. Synthetic-anomaly recall decreased for the excavator but increased for the crane.",
+        "categories": [],
+        "published": "2026-12-23T00:00:00+00:00",
+        "updated": "2026-12-23T00:00:00+00:00",
+        "pdf_url": "",
+        "abs_url": "https://doi.org/10.7735/ksmte.2026.35.6.557",
+        "track": "kr",
+        "slot": "latest",
+        "citation_count": 0,
+        "influential_citation_count": 0,
+        "s2_url": null,
+        "tldr": null,
+        "matched_keywords": [
+          "neural network",
+          "relevance:0.85"
+        ],
+        "affiliations": [
+          "Kangwon National University"
+        ],
+        "source": "openalex_kr",
+        "hf_upvotes": null,
+        "venue": "한국생산제조학회지",
+        "title_local": "온도 통계와 CNN 특징 결합을 이용한 건설장비 유압 부품의 이상 탐지",
+        "title_ko": "온도 통계와 CNN 특징 결합을 이용한 건설장비 유압 부품의 이상 탐지",
+        "summary_ko": "- 건설기계 유압 부품의 고장을 조기에 발견하기 위해 온도 기반의 신뢰할 수 있는 이상 탐지(Anomaly Detection) 기술이 요구됨.\n- 기존의 고온 관심 영역 통계 방식의 한계를 극복하기 위해 전체 맵 통계와 사전 학습된 ResNet18의 특징을 결합한 방법을 제안함.\n- 정상 데이터만 학습하는 원클래스 서포트 벡터 머신(One-Class SVM)을 활용하여 굴착기와 크레인의 열화상을 분석함.\n- 굴착기의 정확도는 77.0%에서 92.4%로 향상되었고, 크레인의 오탐지율(False Positive Rate)은 크게 감소함.\n- 다양한 열화상 특징을 효과적으로 융합하여 건설기계 유압 시스템의 안전성과 진단 성능을 크게 높인 우수한 접근법임.",
+        "tags": [
+          "이상 탐지",
+          "건설기계",
+          "유압 부품",
+          "합성곱 신경망"
+        ],
+        "topics": [
+          "진단·디지털트윈"
+        ]
+      }
+    ]
+  },
+  "papers": [
+    {
+      "arxiv_id": "2612.41064",
+      "title": "Geometry-First Pretraining: Distilling Environment-Invariant Skeleton Structure into Lightweight Convolutional WiFi CSI Encoders for Cross-Environment Activity Recognition",
+      "authors": [
+        "Lei Wang"
+      ],
+      "summary": "Cross-environment deployment is a central WiFi CSI bottleneck: on MMFi (27 categories, four environments), within-domain accuracy is 0.9386 while zero-shot leave-one-environment-out (LODO) collapses to 0.2471. A three-modality attribution localizes the failure to the CSI observation layer: action semantics are environment-invariant (skeleton 0.9973 LODO, mmWave 0.5185, CSI 0.2471), and two falsifications close the zero-label route. Our alternative is geometry-first pretraining: regress pelvis-relative skeleton descriptors, freeze the encoder, rebind a linear readout on K labeled samples. On lightweight convolutional students, a paired five-seed protocol gives 0.419 at K=10 against 0.339 supervised (+8.07+/-0.20 pp, 5/5 seeds) for pretraining-seen target-room subjects; disjoint subjects leave +2.65 pp. The gain is family-scoped, not capacity-scoped: a stronger ResNet2D student reverses it (-2.26+/-0.39 pp, 5/5 seeds), a Transformer backbone is inconclusive, and a capacity scan confirms the sign follows family. A single 256-d model trails a five-backbone supervised ensemble by 0.38 pp at K=10 (within a pre-registered +/-0.5 pp margin, though not equivalent), exceeds it by +1.99 and +4.36 pp at K=20/40, and reaches 0.4860 with five distilled encoders, above the eleven-member pool (0.4519); the gain holds at every K (Bonferroni p<=0.017) and target composition. The recipe: distill geometry where annotation exists; freeze; rebind the readout where it does not.",
+      "categories": [
+        "cs.LG"
+      ],
+      "published": "2026-12-24T14:41:40+00:00",
+      "updated": "2026-12-24T14:41:40+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.41064v1",
+      "abs_url": "https://arxiv.org/abs/2612.41064",
+      "track": "ai",
+      "slot": "impact",
+      "citation_count": 1,
+      "influential_citation_count": 1,
+      "s2_url": "https://www.semanticscholar.org/paper/ba8cea5078a4131ca845d43c62d99e7ba9e2c553",
+      "tldr": "Cross-environment deployment is a central WiFi CSI bottleneck: on MMFi, within-domain accuracy is 0.9386 while zero-shot leave-one-environment-out (LODO) collapses to 0.2471, and a three-modality attribution localizes the failure to the CSI observation layer.",
+      "matched_keywords": [],
+      "affiliations": [],
+      "source": "arxiv",
+      "hf_upvotes": null,
+      "venue": null,
+      "title_local": null,
+      "title_ko": "지오메트리 우선 사전학습: 환경 불변 골격 구조의 증류를 통한 경량 CNN 기반 WiFi CSI 인코더의 크로스 환경 행동 인식",
+      "summary_ko": "- WiFi 채널 상태 정보(CSI) 기반의 행동 인식은 동일 도메인에서 높은 정확도를 보이지만 환경이 바뀌면 성능이 급격히 저하되는 한계가 있음.\n- 행동 의미 자체는 환경에 불변한다는 점에 착안하여, 골격(skeleton) 구조의 기하학적 정보를 먼저 학습하는 '지오메트리 우선 사전학습' 기법을 제안함.\n- 골격 기술자(descriptor)를 회귀하도록 인코더를 사전학습 후 동결하고, 타겟 환경의 적은 레이블 샘플(K)로 선형 판독기를 재결합하여 작동함.\n- 소수의 샘플(K=10)을 사용한 실험에서 제안하는 사전학습 모델이 기존 지도학습 방식보다 우수한 성능을 기록하며 뛰어난 일반화 능력을 입증함.\n- 경량화된 구조에서 특히 큰 성능 향상을 보이며, 적은 데이터로도 다중 백본 앙상블을 능가하는 효율적이고 강력한 크로스 환경 인식 방식을 제시함.",
+      "tags": [
+        "기계공학",
+        "AI",
+        "WiFi CSI",
+        "행동 인식"
+      ],
+      "topics": [
+        "학습이론·최적화·경량화"
+      ]
+    },
+    {
+      "arxiv_id": "2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "authors": [
+        "Yuxuan Zhang",
+        "Haoxiang Cao",
+        "Weicheng Gu",
+        "Weichu Xie",
+        "Hao Zhang",
+        "Yiwen Xie",
+        "Zhishang Xiang",
+        "Junwen Miao",
+        "Dingjie Song",
+        "Zining Huang",
+        "Liya Zhu",
+        "Jiarong Liang",
+        "Cong Wei",
+        "Rui-Jie Zhu",
+        "Ruoxi Ning",
+        "Haohang Huang",
+        "Xuan Lu",
+        "Wenlong Deng",
+        "Jingzhe Ding",
+        "Yifu Luo",
+        "Zehao Jin",
+        "Zelin Zhao",
+        "Hao Yu",
+        "Shukai Liu",
+        "Siwei Wu",
+        "Zhiheng Lyu",
+        "Jiajun Shi",
+        "Yu Wang",
+        "Yueyang Wang",
+        "Yuxuan Wu",
+        "Jingyuan Zhang",
+        "Han Zhou",
+        "Penghui Du",
+        "Xingwei Qu",
+        "Haodong Duan",
+        "Ziyang Wu",
+        "Cheng Luo",
+        "Jun Feng",
+        "Yuyu Zhang",
+        "Mohan Zhang",
+        "Xiaoyu Shen",
+        "Yaxin Du",
+        "Chengyi Yang",
+        "Zhiling Yan",
+        "Yuwen Li",
+        "Haotian Luo",
+        "Xian Wu",
+        "Jiajun Wu",
+        "Shaoyong Li",
+        "Yipeng Zhu",
+        "Zhengkang Guo",
+        "Tuney Zheng",
+        "Jian Yang",
+        "Yuhao Wu",
+        "Chenghua Lin",
+        "Ge Zhang",
+        "Dongfu Jiang",
+        "Ping Nie",
+        "Rui Meng",
+        "Wenhu Chen",
+        "Shen Yan",
+        "Kelsey R. Allen"
+      ],
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-24T18:59:37+00:00",
+      "updated": "2026-12-24T18:59:37+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.41450v1",
+      "abs_url": "https://arxiv.org/abs/2612.41450",
+      "track": "ai",
+      "slot": "latest",
+      "citation_count": null,
+      "influential_citation_count": null,
+      "s2_url": null,
+      "tldr": null,
+      "matched_keywords": [],
+      "affiliations": [],
+      "source": "huggingface",
+      "hf_upvotes": 103,
+      "venue": null,
+      "title_local": null,
+      "title_ko": "RSIBench: AI 에이전트가 자신의 하니스(harness)를 스스로 개선할 수 있는가?",
+      "summary_ko": "- 언어 모델의 맥락과 도구 활용 방식을 결정하는 하니스를 진화시켜 재귀적 자기 개선(RSI)을 구현하려는 시도가 주목받고 있다.\n- AI 에이전트가 학습 작업을 바탕으로 자신의 오픈소스 Pi 하니스를 직접 수정하고 평가하는 벤치마크인 RSIBench를 새롭게 제안한다.\n- 모델 가중치는 고정한 상태로 에이전트가 작업 궤적을 활용해 하니스를 수정하며, 성능이 향상되면 다음 라운드의 하니스로 교체한다.\n- 실험 결과 Claude Opus는 보지 못한 작업에서 8.33%포인트의 성능 향상을 보인 반면, GPT-5.5는 도메인에 따라 편차가 크고 일반화에 한계를 보였다.\n- 보지 못한 작업에 대한 일반화 평가의 중요성을 강조하며, 모델이 자신의 하니스를 개선하는지 검증할 수 있는 실증적 테스트베트를 제공한다.",
+      "tags": [
+        "인공지능 에이전트",
+        "자기 개선",
+        "벤치마크",
+        "언어 모델"
+      ],
+      "topics": [
+        "LLM·생성형·에이전트"
+      ]
+    },
+    {
+      "arxiv_id": "doi:10.30574/gjeta.2025.25.3.0349",
+      "title": "AI-Driven Predictive Maintenance and Process Optimization in Manufacturing Systems Using Machine Learning and Sensor Analytics",
+      "authors": [
+        "Arafat Bin Fazle"
+      ],
+      "summary": "Predictive maintenance and process optimization are critical components in modern manufacturing systems. This paper explores the application of AI-driven predictive maintenance and machine learning techniques in optimizing manufacturing processes using sensor analytics. The proposed methodology is inspired by the \"Edge-Based Predictive Maintenance for Subsonic Wind Tunnel Systems Using Sensor Analytics and Machine Learning\" paper, which emphasizes the use of real-time sensor data, machine learning algorithms, and edge computing for effective predictive maintenance. By implementing this methodology in manufacturing systems, the paper highlights how machine learning models can predict machine failures, optimize process parameters, and reduce downtime. A case study focusing on a manufacturing plant’s production line is analyzed to demonstrate the effectiveness of the proposed solution.",
+      "categories": [],
+      "published": "2025-12-31T00:00:00+00:00",
+      "updated": "2025-12-31T00:00:00+00:00",
+      "pdf_url": "https://gjeta.com/sites/default/files/GJETA-2025-0349.pdf",
+      "abs_url": "https://doi.org/10.30574/gjeta.2025.25.3.0349",
+      "track": "mech",
+      "slot": "impact",
+      "citation_count": 79,
+      "influential_citation_count": 0,
+      "s2_url": null,
+      "tldr": null,
+      "matched_keywords": [
+        "machine learning",
+        "predictive maintenance",
+        "relevance:0.85"
+      ],
+      "affiliations": [
+        "Lamar University"
+      ],
+      "source": "openalex",
+      "hf_upvotes": null,
+      "venue": "Global Journal of Engineering and Technology Advances",
+      "title_local": null,
+      "title_ko": "머신러닝과 센서 분석을 활용한 제조 시스템의 AI 기반 예측 유지보수 및 공정 최적화",
+      "summary_ko": "- 현대 제조 시스템에서 설비의 예측 유지보수와 공정 최적화는 생산 효율성과 직결되는 매우 핵심적인 요소이다.\n- 본 연구는 실시간 센서 데이터와 엣지 컴퓨팅을 결합하여 제조 공정을 개선하는 머신러닝 기반의 방법론을 탐구한다.\n- 아 subsonic 윈드 터널 시스템의 선행 연구에서 영감을 받아, 실제 현장의 센서 분석을 통해 기계 고장을 예측한다.\n- 실제 제조 공장의 생산 라인을 대상으로 한 사례 연구를 통해 제안된 솔루션의 높은 효과성과 실효성을 입증하였다.\n- 머신러닝 모델을 활용해 기계 고장을 사전에 예측하고 다운타임을 줄여 제조 공정의 전반적인 효율성을 크게 향상시킨다.",
+      "tags": [
+        "예측 유지보수",
+        "머신러닝",
+        "센서 분석",
+        "공정 최적화"
+      ],
+      "topics": [
+        "진단·디지털트윈"
+      ]
+    },
+    {
+      "arxiv_id": "doi:10.1016/j.matdes.2026.117816",
+      "title": "Natural frequency prediction of arbitrary pixel-represented cantilever plates via convolutional neural networks: A large-scale study with uncertainty quantification",
+      "authors": [
+        "A. Jafarzadeh Jazi",
+        "R. Tikani",
+        "Samaneh Hosseini Semnani",
+        "S. Ziaei-Rad"
+      ],
+      "summary": "Predicting the dynamic response of non-canonical mechanical components using traditional numerical methods is computationally prohibitive. This study presents a data-driven framework based on Convolutional Neural Networks (CNNs) to forecast the first five natural frequencies of cantilever plates with diverse geometries represented within a fixed 12 × 4 binary grid. Continuous geometries are encoded as binary image matrices that preserve spatial orientation and mass distribution relative to the fixed boundary. The framework is trained and evaluated using a dataset of 178,050 unique samples, each comprising a binary geometric representation and its corresponding first five natural frequencies computed through finite element analysis. The effects of CNN architecture and training loss functions on prediction accuracy are investigated, with the selected configuration excluding pooling layers. Models optimized with Mean Absolute Error loss outperform those using MSE or Huber. On unseen test cases, the framework achieves exceptional accuracy (R 2 > 0.99) with consistent relative error. Residual analysis shows negligible bias (<0.14%) and tight uncertainty bounds (<2.28%) at 95% confidence. Epistemic uncertainty quantification reveals that Deep Ensembles yield more reliable confidence intervals than Monte Carlo Dropout, establishing the method as a fast, high-fidelity surrogate for conventional finite element analysis in complex structural design.",
+      "categories": [],
+      "published": "2027-01-01T00:00:00+00:00",
+      "updated": "2027-01-01T00:00:00+00:00",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0264127526023920/pdf",
+      "abs_url": "https://www.semanticscholar.org/paper/908304811163ccfe43b2ddb2089af00e8e18ac0d",
+      "track": "mech",
+      "slot": "latest",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "s2_url": "https://www.semanticscholar.org/paper/908304811163ccfe43b2ddb2089af00e8e18ac0d",
+      "tldr": null,
+      "matched_keywords": [
+        "neural network",
+        "data-driven",
+        "structural",
+        "finite element",
+        "mechanical",
+        "relevance:0.85"
+      ],
+      "affiliations": [],
+      "source": "s2_search",
+      "hf_upvotes": null,
+      "venue": null,
+      "title_local": null,
+      "title_ko": "합성곱 신경망과 불확실성 정량화를 활용한 임의의 픽셀 표현 캔틸레버 판의 고유 진동수 예측",
+      "summary_ko": "- 비정형 기계 부품의 동적 응답을 전통적 수치 해석으로 예측하는 것은 과도한 연산 비용이 소모되는 한계가 있다.\n- 고정된 이진 격자 내 다양한 형상의 캔틸레버 판(cantilever plate)의 고유 진동수를 예측하기 위해 합성곱 신경망 기반의 프레임워크를 제안한다.\n- 연속적 형상을 공간 배치를 보존하는 이진 이미지 행렬로 부호화하고, 17만 개 이상의 유한요소 해석 데이터셋으로 모델을 학습 및 평가했다.\n- 평균 절대 오차 손실 함수로 최적화된 풀링 층이 없는 모델은 미지의 테스트 케이스에서 0.99를 초과하는 높은 결정계수(R2)를 달성했다.\n- 딥 앙상블을 통한 불확실성 정량화로 기존 유한요소 해석을 대체할 빠르고 신뢰성 높은 대리 모델로서의 가능성을 입증했다.",
+      "tags": [
+        "합성곱 신경망",
+        "기계공학",
+        "고유 진동수",
+        "딥러닝"
+      ],
+      "topics": [
+        "시뮬레이션·구조해석"
+      ]
+    },
+    {
+      "arxiv_id": "doi:10.7735/ksmte.2026.35.6.557",
+      "title": "Anomaly Detection of Hydraulic Components in Construction Equipment Using Fused Temperature Statistics and CNN Features",
+      "authors": [
+        "Chayeop Kim",
+        "Soonhwan Kwon",
+        "Insik Choi",
+        "Minjun Kim",
+        "Junho Baek",
+        "Young-Ho Seo",
+        "Byeonghee Kim"
+      ],
+      "summary": "This study proposes an anomaly detection method for hydraulic components in construction equipment by combining temperature statistics and convolutional neural network features. Unlike previous methods using temperature statistics from high-temperature regions of interest, the proposed method extracts whole-map statistics, multiscale regional maxima, local temperature contrasts, and features from a pretrained ResNet18. A one-class support vector machine is trained for each component using only normal data. Evaluations are performed using normal thermal maps and synthetic local and global heating data from an excavator and a crane. The proposed method achieves the highest accuracy and F1 scores among the compared configurations. Accuracy increases from 77.0% to 92.4% for the excavator and from 75.5% to 84.9% for the crane. False positive rates decrease from 62.3% to 1.1% and from 37.7% to 20.9%, respectively. Synthetic-anomaly recall decreased for the excavator but increased for the crane.",
+      "categories": [],
+      "published": "2026-12-23T00:00:00+00:00",
+      "updated": "2026-12-23T00:00:00+00:00",
+      "pdf_url": "",
+      "abs_url": "https://doi.org/10.7735/ksmte.2026.35.6.557",
+      "track": "kr",
+      "slot": "latest",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "s2_url": null,
+      "tldr": null,
+      "matched_keywords": [
+        "neural network",
+        "relevance:0.85"
+      ],
+      "affiliations": [
+        "Kangwon National University"
+      ],
+      "source": "openalex_kr",
+      "hf_upvotes": null,
+      "venue": "한국생산제조학회지",
+      "title_local": "온도 통계와 CNN 특징 결합을 이용한 건설장비 유압 부품의 이상 탐지",
+      "title_ko": "온도 통계와 CNN 특징 결합을 이용한 건설장비 유압 부품의 이상 탐지",
+      "summary_ko": "- 건설기계 유압 부품의 고장을 조기에 발견하기 위해 온도 기반의 신뢰할 수 있는 이상 탐지(Anomaly Detection) 기술이 요구됨.\n- 기존의 고온 관심 영역 통계 방식의 한계를 극복하기 위해 전체 맵 통계와 사전 학습된 ResNet18의 특징을 결합한 방법을 제안함.\n- 정상 데이터만 학습하는 원클래스 서포트 벡터 머신(One-Class SVM)을 활용하여 굴착기와 크레인의 열화상을 분석함.\n- 굴착기의 정확도는 77.0%에서 92.4%로 향상되었고, 크레인의 오탐지율(False Positive Rate)은 크게 감소함.\n- 다양한 열화상 특징을 효과적으로 융합하여 건설기계 유압 시스템의 안전성과 진단 성능을 크게 높인 우수한 접근법임.",
+      "tags": [
+        "이상 탐지",
+        "건설기계",
+        "유압 부품",
+        "합성곱 신경망"
+      ],
+      "topics": [
+        "진단·디지털트윈"
+      ]
+    }
+  ]
+}
